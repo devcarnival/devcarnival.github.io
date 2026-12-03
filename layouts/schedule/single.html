@@ -43,12 +43,13 @@
           <select id="scheduleTrackFilter" class="dc-select" onchange="filterSchedule()">
             <option value="all">All Tracks &amp; Venues</option>
             <optgroup label="Tracks">
-              <option value="enterprise ai">Enterprise AI</option>
-              <option value="aiops">AIOps Track</option>
-              <option value="ai workshops">AI Workshops</option>
-              <option value="ai engineering">AI Engineering Track</option>
-              <option value="aipedagogy">AIpedagogy Track</option>
-              <option value="aisecops">AISecOps Track</option>
+              <option value="enterprise-ai">Enterprise AI (🏛️ Nalantha)</option>
+              <option value="aiops">AIOps Track (🏛️ Cambridge)</option>
+              <option value="ai-workshops">AI Workshops (🏛️ Harvard)</option>
+              <option value="ai-engineering">AI Engineering Track (🏛️ Warren buffet)</option>
+              <option value="aipedagogy">AIpedagogy Track · Day 1 (🏛️ Ganga)</option>
+              <option value="aisecops">AISecOps Track · Day 2 (🏛️ Ganga)</option>
+              <option value="keynotes">Morning Keynotes (🏛️ Main Hall)</option>
             </optgroup>
             <optgroup label="Halls / Venues">
               <option value="hall:nalantha">🏛️ Nalantha</option>
@@ -165,8 +166,10 @@
                  data-title="{{ lower $kTitle }}"
                  data-speakers="{{ lower (delimit $kSpeakers " ") }}"
                  data-company="{{ lower (delimit $kCompanies " ") }}"
-                 data-track="keynote"
+                 data-track="keynote main hall morning keynotes"
+                 data-track-key="keynotes"
                  data-hall="main hall"
+                 data-hall-slug="main-hall"
                  data-type="keynote"
                  data-summary="{{ lower $kSummary }}">
               <div class="p-3 h-100 d-flex flex-column" style="background:var(--dc-surface-2);border:1px solid var(--dc-line)">

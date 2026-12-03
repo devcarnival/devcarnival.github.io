@@ -49,20 +49,27 @@
     {{ end }}
 
     {{ $combinedTrack := $sTrack }}
+    {{ $trackKey := "general" }}
     {{ if $hallTrack }}
       {{ $combinedTrack = printf "%s %s" $combinedTrack $hallTrack }}
       {{ $lowerHt := lower $hallTrack }}
       {{ if or (strings.Contains $lowerHt "pedagogy") (strings.Contains $lowerHt "aipedagogy") }}
+        {{ $trackKey = "aipedagogy" }}
         {{ $combinedTrack = printf "%s aipedagogy aipetagogy pedagogy petagogy academia academic" $combinedTrack }}
       {{ else if strings.Contains $lowerHt "aisecops" }}
+        {{ $trackKey = "aisecops" }}
         {{ $combinedTrack = printf "%s aisecops secops cybersecurity cyber security" $combinedTrack }}
       {{ else if strings.Contains $lowerHt "aiops" }}
+        {{ $trackKey = "aiops" }}
         {{ $combinedTrack = printf "%s aiops sre devops infrastructure" $combinedTrack }}
-      {{ else if strings.Contains $lowerHt "enterprise ai" }}
+      {{ else if strings.Contains $lowerHt "enterprise" }}
+        {{ $trackKey = "enterprise-ai" }}
         {{ $combinedTrack = printf "%s enterprise ai" $combinedTrack }}
-      {{ else if strings.Contains $lowerHt "ai engineering" }}
+      {{ else if strings.Contains $lowerHt "engineering" }}
+        {{ $trackKey = "ai-engineering" }}
         {{ $combinedTrack = printf "%s ai engineering" $combinedTrack }}
       {{ else if strings.Contains $lowerHt "workshop" }}
+        {{ $trackKey = "ai-workshops" }}
         {{ $combinedTrack = printf "%s workshop hands-on" $combinedTrack }}
       {{ end }}
     {{ end }}
@@ -72,7 +79,9 @@
          data-speakers="{{ lower (delimit $sSpeakers " ") }}"
          data-company="{{ lower (delimit $sCompanies " ") }}"
          data-track="{{ lower $combinedTrack }}"
+         data-track-key="{{ $trackKey }}"
          data-hall="{{ lower (or $slot.hall "") }}"
+         data-hall-slug="{{ (or $slot.hall "") | urlize }}"
          data-type="{{ lower $sType }}"
          data-summary="{{ lower $sSummary }}">
       <div class="dc-timeline-marker" aria-hidden="true"></div>
@@ -199,32 +208,41 @@
 
   {{ else }}
     {{/* Workshop or placeholder cell without dedicated session page */}}
-    {{ $isWs := or (strings.Contains (lower (or $slot.range "")) "workshop") (strings.Contains (lower (or $slot.meta "")) "workshop") (strings.Contains (lower (or $slot.title "")) "workshop") }}
-    {{ $placeholderType := cond $isWs "workshop" "talk" }}
+    {{ $trackKey := "general" }}
     {{ $combinedPlaceholderTrack := or $slot.meta "" }}
     {{ if $hallTrack }}
       {{ $combinedPlaceholderTrack = printf "%s %s" $combinedPlaceholderTrack $hallTrack }}
       {{ $lowerHt := lower $hallTrack }}
       {{ if or (strings.Contains $lowerHt "pedagogy") (strings.Contains $lowerHt "aipedagogy") }}
+        {{ $trackKey = "aipedagogy" }}
         {{ $combinedPlaceholderTrack = printf "%s aipedagogy aipetagogy pedagogy petagogy academia academic" $combinedPlaceholderTrack }}
       {{ else if strings.Contains $lowerHt "aisecops" }}
+        {{ $trackKey = "aisecops" }}
         {{ $combinedPlaceholderTrack = printf "%s aisecops secops cybersecurity cyber security" $combinedPlaceholderTrack }}
       {{ else if strings.Contains $lowerHt "aiops" }}
+        {{ $trackKey = "aiops" }}
         {{ $combinedPlaceholderTrack = printf "%s aiops sre devops infrastructure" $combinedPlaceholderTrack }}
-      {{ else if strings.Contains $lowerHt "enterprise ai" }}
+      {{ else if strings.Contains $lowerHt "enterprise" }}
+        {{ $trackKey = "enterprise-ai" }}
         {{ $combinedPlaceholderTrack = printf "%s enterprise ai" $combinedPlaceholderTrack }}
-      {{ else if strings.Contains $lowerHt "ai engineering" }}
+      {{ else if strings.Contains $lowerHt "engineering" }}
+        {{ $trackKey = "ai-engineering" }}
         {{ $combinedPlaceholderTrack = printf "%s ai engineering" $combinedPlaceholderTrack }}
       {{ else if strings.Contains $lowerHt "workshop" }}
+        {{ $trackKey = "ai-workshops" }}
         {{ $combinedPlaceholderTrack = printf "%s workshop hands-on" $combinedPlaceholderTrack }}
       {{ end }}
     {{ end }}
+    {{ $isWs := or (strings.Contains (lower (or $slot.range "")) "workshop") (strings.Contains (lower (or $slot.meta "")) "workshop") (strings.Contains (lower (or $slot.title "")) "workshop") (eq $trackKey "ai-workshops") }}
+    {{ $placeholderType := cond $isWs "workshop" "talk" }}
     <div class="dc-timeline-node schedule-item"
          data-title="{{ lower (or $slot.title "workshop") }}"
          data-speakers="{{ lower (or $slot.speaker "") }}"
          data-company=""
          data-track="{{ lower $combinedPlaceholderTrack }}"
+         data-track-key="{{ $trackKey }}"
          data-hall="{{ lower (or $slot.hall "") }}"
+         data-hall-slug="{{ (or $slot.hall "") | urlize }}"
          data-type="{{ $placeholderType }}"
          data-summary="{{ lower (or $slot.meta "") }}">
       <div class="dc-timeline-marker dc-timeline-marker--alt" aria-hidden="true"></div>
