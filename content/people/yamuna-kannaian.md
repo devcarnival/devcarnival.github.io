@@ -1,7 +1,7 @@
 ---
 title: "Yamuna Kannaian"
 designation: "Technology Leader & Enterprise Architect"
-company: "Infosys"
+company: "TBD"
 image: "images/people/yamuna-kannaian.png"
 ---
 

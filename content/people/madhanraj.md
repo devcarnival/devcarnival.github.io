@@ -1,7 +1,7 @@
 ---
 title: "Madhanraj Jeyapragasam"
 designation: "Enterprise Architect & IT Strategist"
-company: "Infosys"
+company: "TBD"
 image: "images/people/madhanraj.jpeg"
 socials:
   linkedin: "https://www.linkedin.com/in/jmadhanraj/"

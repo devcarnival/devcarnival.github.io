@@ -10,7 +10,7 @@ socials:
   website: "https://abirami.dev"
 ---
 
-Abirami Sukumaran is a Staff Developer Advocate at Google Cloud specializing in cloud databases, data architecture, and modern data-to-AI ecosystems. With nearly two decades of software engineering experience spanning Google, IBM, Citrix, and Infosys, she empowers enterprise developers to architect resilient data pipelines and intelligent applications.
+Abirami Sukumaran is a Staff Developer Advocate at Google Cloud specializing in cloud databases, data architecture, and modern data-to-AI ecosystems. With nearly two decades of software engineering experience spanning Google, IBM, Citrix, and TBD, she empowers enterprise developers to architect resilient data pipelines and intelligent applications.
 
 Her work focuses on database internals, in-database machine learning, and scalable vector search architectures that enable modern generative AI workloads. She actively champions developer tooling, database optimization, and open data architectures across global developer ecosystems.
 

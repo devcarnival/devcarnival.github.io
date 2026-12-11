@@ -1,7 +1,7 @@
 # DevCarnival Site — Project Overview
 
 The public website for **DevCarnival**, a two-day global tech festival in Chennai
-(Infosys, Mahindra City) that brings together tech communities, industry, and
+(TBD, ) that brings together tech communities, industry, and
 academia. Tagline: *"Technology. People. Purpose."*
 
 This document describes how the site is built, the content model it relies on,
@@ -205,7 +205,7 @@ card tag sets are present — social sharing was clearly a priority.
 
 ## 5. Current content state
 
-- **Event dates**: Fri Jan 8 – Sat Jan 9, 2027, at Infosys Mahindra City, Chennai.
+- **Event dates**: Fri Jan 8 – Sat Jan 9, 2027, at TBD , Chennai.
 - **14 people**, grouped into **6 teams**: Core Organizing Committee, Academia,
   Promotion Team, AI Team, Hackathon Team, Technical Review Committee.
 - **4 sessions** published (Spring AI agentic patterns, designing for the AI age,

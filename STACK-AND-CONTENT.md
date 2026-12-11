@@ -154,7 +154,7 @@ project cards with images needs to add that markup.
 | `https://github.com/<handle>.png?size=200` | `people/single.html` avatar (112×112 render) |
 | `https://github.com/<handle>.png?size=80` | `team/single.html` avatar (56×56 render) |
 | `https://tamilnadujug.org/assets/tamil_jug-dZMYtDXl.jpeg` | Tamilnadu JUG logo |
-| `https://javafest.org/images/infosys_logo.jpeg` | TechCohere logo |
+| `https://javafest.org/images/TBD_logo.jpeg` | TechCohere logo |
 | `https://lh3.googleusercontent.com/sitesv/AG8ngQW...=w16383` (Google Sites) | Raithu hero — **fragile** |
 
 Avatar rule: **a person's GitHub handle IS their avatar.** No image assets per person.
@@ -201,7 +201,7 @@ Two kinds. **(A) Chrome** = hardcoded in templates, you will rewrite it.
   — mechanism: `replace $heading $highlight ""` then re-append highlight in a span
 - lead: *"Inspired by the spirit of a true carnival, DevCarnival is a two-day global festival uniting tech communities, industry, and academia. A celebration of fulfillment and purpose-oriented engineering."*
 - CTA: **`Register Now`** → `#register` ← **dead anchor, exists nowhere**
-- event card: `Global Gathering` / `Fri, Jan 8, 2027 & Sat, Jan 9, 2027` / `Infosys, Mahindra City, Chennai`
+- event card: `Global Gathering` / `Fri, Jan 8, 2027 & Sat, Jan 9, 2027` / `TBD, , Chennai`
 - pillars block has `id="team"` (misleading), items numbered `01 / …` via `printf "%02d"`
 
 **`session/list.html`** — h1 `Technical Sessions` · lead *"Deep dives, keynotes, and masterclasses from industry practitioners."* · h2 `<year> Schedule & Tracks` · badge `Live Track` · card CTA `View Abstract` · footer `Session Archives:` + `<year> Catalog`
