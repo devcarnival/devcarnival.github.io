@@ -6,7 +6,6 @@ keywords:
   - "DevCarnival Chennai"
   - "Tech Conference Chennai"
   - "Chennai Developer Festival 2027"
-  - "TBD "
   - "Tech Talks Chennai"
   - "AI Conference India"
   - "Tech Pavilion"
@@ -56,7 +55,7 @@ hero:
 event:
   label: "Global Gathering"
   date: "Fri, Jan 8, 2027 & Sat, Jan 9, 2027"
-  location: "TBD, , Chennai"
+  location: "Chennai"
 pillars:
   - title: "Parallel Tech Tracks"
     description: "Deep-dive tech talks and workshops spread across multiple parallel tracks covering AI, cloud-native technologies, backend and full-stack engineering, DevOps, software testing & UI quality, Java, and emerging technologies."
