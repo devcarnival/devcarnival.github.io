@@ -218,8 +218,8 @@ card tag sets are present — social sharing was clearly a priority.
 - **Schedule** (`content/schedule.html`, ~390 lines of hand-written Bootstrap):
   two Bootstrap pill tabs — *Day 1: AI Day & Workshops*, *Day 2: Tech Talks*.
   Each day opens with three 20-minute keynotes in the Main Hall, then parallel
-  tracks across four rooms — **Cambridge**, **Harvard**, **Nalantha**, and
-  **Ganga** (the academia track). Runs 09:00–17:20. Slots are still
+  tracks across four rooms — **Hall #2**, **Hall #3**, **Hall #1**, and
+  **Hall #5** (the academia track). Runs 09:00–17:20. Slots are still
   placeholders ("Keynote 1", "Workshop 3B").
 
 Overall the site is **structurally complete and content-incomplete**: the

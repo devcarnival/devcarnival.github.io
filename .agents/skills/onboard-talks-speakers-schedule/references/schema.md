@@ -130,19 +130,19 @@ Sessions must strictly follow this 4-part structure:
 
 #### Day 1 · AI Day & Workshops (Jan 8, 2027)
 - `Main Hall`: Morning Keynotes (9:00 AM – 10:00 AM)
-- `Nalantha`: Java AI Track
-- `Harvard`: Applied AI & Systems Track
-- `Cambridge`: Cloud & DevOps AI Track
-- `Ganga`: Academia Track
-- `Warren buffet`: Hands-on AI Workshops
+- `Hall #1`: Java AI Track
+- `Hall #3`: Applied AI & Systems Track
+- `Hall #2`: Cloud & DevOps AI Track
+- `Hall #5`: Academia Track
+- `Hall #4`: Hands-on AI Workshops
 
 #### Day 2 · Tech Talks (Jan 9, 2027)
 - `Main Hall`: Morning Keynotes (9:00 AM – 10:00 AM)
-- `Nalantha`: Enterprise Track
-- `Harvard`: AI Systems & Engineering Track
-- `Cambridge`: Cloud & DevOps Track
-- `Ganga`: Cyber Security Track
-- `Warren buffet`: Applied AI & Deep Tech Track
+- `Hall #1`: Enterprise Track
+- `Hall #3`: AI Systems & Engineering Track
+- `Hall #2`: Cloud & DevOps Track
+- `Hall #5`: Cyber Security Track
+- `Hall #4`: Applied AI & Deep Tech Track
 
 ### Schedule Entry Types
 
@@ -157,14 +157,14 @@ Placed under `days -> [id: "day1" / "day2"] -> keynotes -> slots`:
 #### Type B: Standard Track Talk
 Placed under `days -> [id: "day1" / "day2"] -> rows -> [matching time] -> cells`:
 ```yaml
-- hall: "Nalantha"
+- hall: "Hall #1"
   session: "session-slug"
 ```
 
 #### Type C: Extended Workshop / Multi-Slot Session
 Placed under `cells` with `range` and `rowspan`:
 ```yaml
-- hall: "Warren buffet"
+- hall: "Hall #4"
   session: "session-slug"
   range: "10:00 AM – 11:30 AM · Hands-on Workshop"
   rowspan: 2

@@ -50,7 +50,7 @@ Before creating or editing any files, inspect the user's provided input. If **an
 | Field | Description | If Missing |
 | :--- | :--- | :--- |
 | **Conference Day** | `day1` (Jan 8, 2027) or `day2` (Jan 9, 2027) | **Ask user** if schedule placement is requested |
-| **Venue / Hall** | Hall name (Main Hall for Keynotes; Nalantha, Harvard, Cambridge, Ganga, Warren buffet for tracks) | **Ask user** or infer from track |
+| **Venue / Hall** | Hall name (Main Hall for Keynotes; Hall #1, Hall #3, Hall #2, Hall #5, Hall #4 for tracks) | **Ask user** or infer from track |
 | **Time Slot** | Start and end time (e.g. "10:00 AM – 10:45 AM") | **Ask user** |
 
 ---
@@ -81,7 +81,7 @@ I have reviewed the details for the proposed speaker and session: **[Title / Spe
 
 3. **Schedule Placement (Optional):**
    - Day: (Day 1 - Jan 8 / Day 2 - Jan 9)
-   - Hall / Venue: (Nalantha, Harvard, Cambridge, Ganga, Warren buffet, Main Hall)
+   - Hall / Venue: (Hall #1, Hall #3, Hall #2, Hall #5, Hall #4, Main Hall)
    - Time Slot: (e.g., 10:45 AM – 11:30 AM)
 ```
 
@@ -171,7 +171,7 @@ If the user specified a time slot and hall, integrate the session into `data/sch
 - **For Multi-slot Workshops:**
   Specify `range` and `rowspan`:
   ```yaml
-  - hall: "Warren buffet"
+  - hall: "Hall #4"
     session: "<session-slug>"
     range: "10:00 AM – 11:30 AM · Hands-on Workshop"
     rowspan: 2

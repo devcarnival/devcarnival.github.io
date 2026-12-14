@@ -334,12 +334,12 @@ a real template. Content today:
 
 Header: h1 `Schedule` · lead `Keynotes, Hands-on Workshops & Tech Talks` · badge `⏰ 9:00 AM – 5:20 PM`
 Tabs: `🗓️ Day 1: AI Day & Workshops` · `🗓️ Day 2: Tech Talks`
-Rooms: **Nalantha**, **Harvard**, **Cambridge**, **Ganga** (Ganga = Academia Track on Day 1) + **Main Hall** for keynotes.
+Rooms: **Hall #1**, **Hall #3**, **Hall #2**, **Hall #5** (Hall #5 = Academia Track on Day 1) + **Main Hall** for keynotes.
 
 **Day 1** — Main Hall `Morning Keynotes`: Keynote 1 (09:00–09:20), Keynote 2 (09:20–09:40), Keynote 3 (09:40–10:00).
 `Parallel Workshops & Academia Track` table (col 1 = `Time Slot`):
 
-| Slot | Nalantha | Harvard | Cambridge | Ganga (Academia) |
+| Slot | Hall #1 | Hall #3 | Hall #2 | Hall #5 (Academia) |
 | --- | --- | --- | --- | --- |
 | 10:00–10:45 | Workshop 1A · Cloud & DevOps (10:00–11:30) | Workshop 1B · Full Stack Development (10:00–11:30) | Workshop 1C · AI & Machine Learning (10:00–11:30) | Talk 1D · Academic Research & Innovation |
 | 10:45–11:30 | ↑ | ↑ | ↑ | Talk 2D · Industry Collaboration in Academia |
