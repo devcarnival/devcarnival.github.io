@@ -121,6 +121,7 @@
           <span>{{ .title }}</span>
         </h2>
         <div class="dc-panel__body">
+          {{ $keynoteColClass := cond (eq (len .slots) 2) "col-md-6" "col-md-4" }}
           <div class="row g-3">
             {{ range .slots }}
             {{ $kTitle := .title }}
@@ -159,7 +160,7 @@
                 {{ $kSpeakers = $kSpeakers | append . }}
               {{ end }}
             {{ end }}
-            <div class="col-md-4 schedule-item schedule-keynote-item"
+            <div class="{{ $keynoteColClass }} schedule-item schedule-keynote-item"
                  data-title="{{ lower $kTitle }}"
                  data-speakers="{{ lower (delimit $kSpeakers " ") }}"
                  data-company="{{ lower (delimit $kCompanies " ") }}"

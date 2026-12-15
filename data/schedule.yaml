@@ -13,13 +13,12 @@ days:
     venue: Main Hall
     title: Main Hall · Morning Keynotes
     slots:
-    - time: 09:00 AM – 09:20 AM
+    - time: 09:00 AM – 09:30 AM
       title: 'Skills for the Future: Engineering Talent for the AI & Deep-Tech Era'
       session: future-skills
-    - time: 09:20 AM – 09:40 AM
-      title: Keynote 2 — TBA
-    - time: 09:40 AM – 10:00 AM
-      title: Keynote 3 — TBA
+    - time: 09:30 AM – 10:00 AM
+      title: 'India''s Next IT Opportunity: Reimagining Software in the AI Era'
+      session: reimagining-software-india
   section_title: Workshops & Parallel Tracks
   halls:
   - name: Guindy Hall
@@ -39,23 +38,27 @@ days:
       session: whats-inside-a-container-image-run-it-on-three-runtimes-and-find-out
     - hall: Adyar Lab
       session: connecting-the-dots-knowledge-context-and-procedural-graphs-made-simple
-      range: 10:00 AM – 11:30 AM · Hands-on Workshop
+      range: 10:00 AM – 11:40 AM · Hands-on Workshop
       rowspan: 2
     - hall: Besant Hall
       session: open-source-eda-with-esim
-      range: 10:00 AM – 11:30 AM · Hands-on Workshop
+      range: 10:00 AM – 11:40 AM · Hands-on Workshop
       rowspan: 2
-  - time: 10:45 AM – 11:30 AM
+  - is_break: true
+    time: 10:45 AM – 10:55 AM
+    icon: 🔄
+    text: Buffer & Speaker Transition (10 Mins)
+  - time: 10:55 AM – 11:40 AM
     cells:
     - hall: Guindy Hall
       session: software-development-in-the-age-of-ai
     - hall: Taramani Hall
       session: kubernetes-meets-ai-agents
   - is_break: true
-    time: 11:30 AM – 11:40 AM
+    time: 11:40 AM – 11:55 AM
     icon: ☕
-    text: Morning Tea Break (10 Mins)
-  - time: 11:40 AM – 12:25 PM
+    text: Morning Tea Break (15 Mins)
+  - time: 11:55 AM – 12:40 PM
     cells:
     - hall: Guindy Hall
       session: from-prompt-to-patch-how-ai-coding-agents-work
@@ -63,78 +66,62 @@ days:
       session: every-token-has-an-owner-inference-cost-as-a-platform-feature
     - hall: Adyar Lab
       session: your-ai-engineering-team-in-a-box-build-collaborative-agents-that-plan-code-and-review
-      range: 11:40 AM – 01:10 PM · Hands-on Workshop
+      range: 11:55 AM – 01:35 PM · Hands-on Workshop
       rowspan: 2
     - hall: Besant Hall
       session: algo-thinking-in-ai-world
-  - time: 12:25 PM – 01:10 PM
+  - is_break: true
+    time: 12:40 PM – 12:50 PM
+    icon: 🔄
+    text: Buffer & Speaker Transition (10 Mins)
+  - time: 12:50 PM – 01:35 PM
     cells:
     - hall: Guindy Hall
       session: when-agents-become-the-users
     - hall: Taramani Hall
-      session: from-dashboards-to-dialogue
+      session: beyond-mcp-the-missing-layers-of-production-ready-agentic-ai
     - hall: Besant Hall
       title: Talk 2D
       meta: Academic Research Showcase
-      range: 12:25 PM – 01:10 PM
+      range: 12:50 PM – 01:35 PM
   - is_break: true
-    time: 01:10 PM – 01:55 PM
+    time: 01:35 PM – 02:20 PM
     icon: 🍃
     text: Lunch Break (45 Mins)
-  - time: 01:55 PM – 02:40 PM
+  - time: 02:20 PM – 03:05 PM
     cells:
     - hall: Guindy Hall
       session: the-ai-native-developer
     - hall: Taramani Hall
-      session: beyond-mcp-the-missing-layers-of-production-ready-agentic-ai
+      session: the-energy-bill-of-a-prompt
     - hall: Adyar Lab
       session: trust-but-verify-building-ai-agents
-      range: 01:55 PM – 03:25 PM · Hands-on Workshop
+      range: 02:20 PM – 04:00 PM · Hands-on Workshop
       rowspan: 2
-    - hall: Besant Hall
-      title: Talk 3D
-      meta: Industry-Academia Collaboration
-      range: 01:55 PM – 02:40 PM
-  - time: 02:40 PM – 03:25 PM
-    cells:
-    - hall: Guindy Hall
-      session: the-agent-said-it-succeeded-database-says-otherwise
-    - hall: Taramani Hall
-      session: the-energy-bill-of-a-prompt
     - hall: Besant Hall
       session: sound-you-hear-and-the-engineering-behind-it
   - is_break: true
-    time: 03:25 PM – 03:35 PM
-    icon: ☕
-    text: Evening Tea Break (10 Mins)
-  - time: 03:35 PM – 04:20 PM
+    time: 03:05 PM – 03:15 PM
+    icon: 🔄
+    text: Buffer & Speaker Transition (10 Mins)
+  - time: 03:15 PM – 04:00 PM
     cells:
     - hall: Guindy Hall
       session: java-apis-to-ai-agents
     - hall: Taramani Hall
       session: what-actually-happens-when-you-put-an-application-on-aws
-    - hall: Adyar Lab
-      session: engineering-harness-for-enterprise-applications
-      range: 03:35 PM – 05:05 PM · Hands-on Workshop
-      rowspan: 2
     - hall: Besant Hall
-      title: Talk 4D
-      meta: Open Source in Higher Education
-      range: 03:35 PM – 04:20 PM
-  - time: 04:20 PM – 05:05 PM
-    cells:
-    - hall: Guindy Hall
-      session: leveraging-enterprise-context-brain
-    - hall: Taramani Hall
-      session: quantum-for-developers-whats-real-whats-hype-and-how-to-start-your-journey
-    - hall: Besant Hall
-      title: Talk 5D
-      meta: Academic Leadership & Student Innovation
-      range: 04:20 PM – 05:05 PM
+      title: Talk 3D
+      meta: Industry-Academia Collaboration
+      range: 03:15 PM – 04:00 PM
   - is_break: true
-    time: 05:05 PM – 05:20 PM
+    time: 04:00 PM – 04:15 PM
+    icon: ☕
+    text: Evening Tea Break (15 Mins)
+  - is_break: true
+    time: 04:15 PM – 05:20 PM
     icon: 🎉
-    text: Valedictory & Day 1 Wrap-up
+    text: Valedictory, Networking & Day 1 Wrap-up (65 Mins)
 - id: day2
   name: Day 2 · Tech Talks
   date: Jan 9, 2027
@@ -142,13 +129,10 @@ days:
     venue: Main Hall
     title: Main Hall · Morning Keynotes
     slots:
-    - time: 09:00 AM – 09:20 AM
-      title: 'India''s Next IT Opportunity: Reimagining Software in the AI Era'
-      session: reimagining-software-india
-    - time: 09:20 AM – 09:40 AM
+    - time: 09:00 AM – 09:30 AM
+      title: Keynote 1 — TBA
+    - time: 09:30 AM – 10:00 AM
       title: Keynote 2 — TBA
-    - time: 09:40 AM – 10:00 AM
-      title: Keynote 3 — TBA
   section_title: Parallel Tech Talks
   halls:
   - name: Guindy Hall
@@ -163,10 +147,9 @@ days:
   - time: 10:00 AM – 10:45 AM
     cells:
     - hall: Guindy Hall
-      session: building-durable-ai-agents-from-scratch
+      session: the-agent-said-it-succeeded-database-says-otherwise
     - hall: Taramani Hall
-      title: Talk 1C
-      meta: Intelligent Cloud Infrastructure & Automated Tuning
+      session: from-dashboards-to-dialogue
     - hall: Adyar Lab
       session: build-patch-ship-securing-containers-with-cloud-native-buildpacks
       range: 10:00 AM – 11:40 AM · Hands-on Workshop
@@ -180,10 +163,9 @@ days:
   - time: 10:55 AM – 11:40 AM
     cells:
     - hall: Guindy Hall
-      session: from-demo-to-dependable-journey-of-taking-ai-from-experiment-to-enterprise-scale
+      session: leveraging-enterprise-context-brain
     - hall: Taramani Hall
-      title: Talk 2C
-      meta: Kubernetes & Multi-Cloud Autonomous AIOps
+      session: quantum-for-developers-whats-real-whats-hype-and-how-to-start-your-journey
     - hall: Besant Hall
       session: from-vulnerability-to-explanatory-patch
   - is_break: true
@@ -193,10 +175,9 @@ days:
   - time: 11:50 AM – 12:35 PM
     cells:
     - hall: Guindy Hall
-      session: ai-without-the-cloud-building-local-ai-applications-with-microsoft-foundry-local
+      session: building-durable-ai-agents-from-scratch
     - hall: Taramani Hall
-      title: Talk 3C
-      meta: Self-Healing CI/CD & Automated GitOps
+      session: nullable-is-not-a-user-word-what-building-fast-still-misses
     - hall: Adyar Lab
       session: local-first-office-agents
       meta: 'Hands-on Workshop: Small Language Models on Local Runtimes'
@@ -209,7 +190,7 @@ days:
   - time: 01:25 PM – 02:10 PM
     cells:
     - hall: Guindy Hall
-      session: from-data-to-meaning-the-role-of-ontology-in-artificial-intelligence
+      session: from-demo-to-dependable-journey-of-taking-ai-from-experiment-to-enterprise-scale
     - hall: Taramani Hall
       title: Talk 4C
       meta: 'AI Observability: Telemetry to Root-Cause Reasoning'
@@ -226,7 +207,7 @@ days:
   - time: 02:20 PM – 03:05 PM
     cells:
     - hall: Guindy Hall
-      session: nullable-is-not-a-user-word-what-building-fast-still-misses
+      session: ai-without-the-cloud-building-local-ai-applications-with-microsoft-foundry-local
     - hall: Taramani Hall
       title: Talk 5C
       meta: Serverless Model Serving & Edge Ops
@@ -239,15 +220,13 @@ days:
   - time: 03:25 PM – 04:10 PM
     cells:
     - hall: Guindy Hall
-      title: Talk 6A
-      meta: Enterprise AI Roadmap & Strategic Governance
+      session: from-data-to-meaning-the-role-of-ontology-in-artificial-intelligence
     - hall: Taramani Hall
       title: Talk 6C
       meta: 'Platform Engineering: Self-Service AIOps Foundations'
     - hall: Adyar Lab
-      title: Workshop 4B
-      meta: AI Evaluation Harnesses & Model Optimization Workshop
-      range: 03:25 PM – 04:10 PM · Hands-on Workshop
+      session: engineering-harness-for-enterprise-applications
+      range: 03:25 PM – 04:55 PM · Hands-on Workshop
     - hall: Besant Hall
       session: from-code-to-detection
   - is_break: true
