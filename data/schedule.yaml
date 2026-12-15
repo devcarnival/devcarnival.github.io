@@ -42,8 +42,6 @@ days:
       rowspan: 2
     - hall: Besant Hall
       session: open-source-eda-with-esim
-      range: 10:00 AM – 11:40 AM · Hands-on Workshop
-      rowspan: 2
   - is_break: true
     time: 10:45 AM – 10:55 AM
     icon: 🔄
@@ -54,6 +52,10 @@ days:
       session: software-development-in-the-age-of-ai
     - hall: Taramani Hall
       session: kubernetes-meets-ai-agents
+    - hall: Besant Hall
+      title: Programming Languages for AI World
+      speaker: Samir Kamerkar & Sathish Kumar Thiyagarajan
+      meta: Software Engineering in the World of AI (Q&A / Backup Session)
   - is_break: true
     time: 11:40 AM – 11:55 AM
     icon: ☕
@@ -69,7 +71,8 @@ days:
       range: 11:55 AM – 01:35 PM · Hands-on Workshop
       rowspan: 2
     - hall: Besant Hall
-      session: algo-thinking-in-ai-world
+      title: Algorithms and AI
+      meta: Covering Assessments and Evaluation in the AI World
   - is_break: true
     time: 12:40 PM – 12:50 PM
     icon: 🔄
@@ -81,9 +84,9 @@ days:
     - hall: Taramani Hall
       session: beyond-mcp-the-missing-layers-of-production-ready-agentic-ai
     - hall: Besant Hall
-      title: Talk 2D
-      meta: Academic Research Showcase
-      range: 12:50 PM – 01:35 PM
+      title: Fear of Failure
+      speaker: Prof. Bhaskar
+      meta: AI Pedagogy Talk
   - is_break: true
     time: 01:35 PM – 02:20 PM
     icon: 🍃
@@ -99,7 +102,9 @@ days:
       range: 02:20 PM – 04:00 PM · Hands-on Workshop
       rowspan: 2
     - hall: Besant Hall
-      session: sound-you-hear-and-the-engineering-behind-it
+      title: Industry Expectation (Internships & Jobs)
+      speaker: Rajendran Dandapani
+      meta: AI Pedagogy Talk
   - is_break: true
     time: 03:05 PM – 03:15 PM
     icon: 🔄
@@ -111,13 +116,18 @@ days:
     - hall: Taramani Hall
       session: what-actually-happens-when-you-put-an-application-on-aws
     - hall: Besant Hall
-      title: Talk 3D
-      meta: Industry-Academia Collaboration
-      range: 03:15 PM – 04:00 PM
+      title: Journey from Professor to Professional
+      meta: AI Pedagogy Talk
   - is_break: true
     time: 04:00 PM – 04:15 PM
     icon: ☕
     text: Evening Tea Break (15 Mins)
+  - time: 04:15 PM – 05:00 PM
+    cells:
+    - hall: Besant Hall
+      title: 'Workshop: Curriculum Design / Panel Discussion'
+      meta: Hands-on Workshop & Panel Discussion
+      range: 04:15 PM – 05:00 PM · Hands-on Workshop
   - is_break: true
     time: 04:15 PM – 05:20 PM
     icon: 🎉

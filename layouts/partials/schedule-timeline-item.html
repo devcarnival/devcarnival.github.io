@@ -265,6 +265,9 @@
         </div>
         <div class="dc-timeline-card__body">
           <h3 class="dc-timeline-title text-reset">{{ $slot.title | default "Workshop" }}</h3>
+          {{ with $slot.speaker }}
+            <span class="dc-mono d-block mb-2" style="font-size:.82rem;color:var(--dc-cyan);">🎙️ {{ . }}</span>
+          {{ end }}
           {{ with $slot.meta }}
             <p class="dc-timeline-desc__text mb-0" style="color:var(--dc-text-dim);">
               {{ . }}
