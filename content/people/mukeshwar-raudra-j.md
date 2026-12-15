@@ -2,6 +2,7 @@
 title: "Mukeshwar Raudra J"
 designation: "IBM Qiskit Advocate & Founder"
 company: "Nexora Community"
+image: "images/people/mukeshwar-raudra-j.jpg"
 socials:
   github: "P-r-o-f-e-s-s-o-r"
   linkedin: "https://www.linkedin.com/in/mukeshwar-raudra/"
