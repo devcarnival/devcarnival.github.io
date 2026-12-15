@@ -2,6 +2,7 @@
 title: "Ashwini Mahendiran"
 designation: "AI Engineer & Researcher"
 company: "Enterprise AI & Cloud AIOps"
+image: "images/people/ashwini-mahendiran.jpg"
 socials:
   github: "Ashwini-developer"
   linkedin: "https://www.linkedin.com/in/ashwinimahendiran/"

@@ -2,6 +2,7 @@
 title: "Nishant Kumar Thakur"
 designation: "Senior Computer Scientist"
 company: "Adobe"
+image: "images/people/nishant-kumar-thakur.png"
 socials:
   github: "nkthakur48"
   linkedin: "https://www.linkedin.com/in/nishantkthakur/"

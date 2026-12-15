@@ -2,6 +2,7 @@
 title: "Paranitharan Kalaiselvan"
 designation: "Principal Engineer"
 company: "Comcast"
+image: "images/people/paranitharan-kalaiselvan.jpg"
 socials:
   github: "Paranitharan1110"
   linkedin: "https://www.linkedin.com/in/paranitharan-kalaiselvan-41815377/"
