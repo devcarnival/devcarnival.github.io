@@ -50,7 +50,7 @@ Before creating or editing any files, inspect the user's provided input. If **an
 | Field | Description | If Missing |
 | :--- | :--- | :--- |
 | **Conference Day** | `day1` (Jan 8, 2027) or `day2` (Jan 9, 2027) | **Ask user** if schedule placement is requested |
-| **Venue / Hall** | Hall name (Main Hall for Keynotes; Hall #1, Hall #3, Hall #2, Hall #5, Hall #4 for tracks) | **Ask user** or infer from track |
+| **Venue / Hall** | Hall name (`Main Hall` for Keynotes; `Guindy Hall`, `Taramani Hall`, `Adyar Lab`, `Besant Hall` for the 4 parallel tracks) | **Ask user** or infer from track |
 | **Time Slot** | Start and end time (e.g. "10:00 AM – 10:45 AM") | **Ask user** |
 
 ---
@@ -81,7 +81,7 @@ I have reviewed the details for the proposed speaker and session: **[Title / Spe
 
 3. **Schedule Placement (Optional):**
    - Day: (Day 1 - Jan 8 / Day 2 - Jan 9)
-   - Hall / Venue: (Hall #1, Hall #3, Hall #2, Hall #5, Hall #4, Main Hall)
+   - Hall / Venue: (Guindy Hall - Enterprise AI, Taramani Hall - AIOps Track, Adyar Lab - AI Workshops, Besant Hall - AIpedagogy Track on Day 1 / AISecOps Track on Day 2, Main Hall - Keynotes)
    - Time Slot: (e.g., 10:45 AM – 11:30 AM)
 ```
 
@@ -171,7 +171,7 @@ If the user specified a time slot and hall, integrate the session into `data/sch
 - **For Multi-slot Workshops:**
   Specify `range` and `rowspan`:
   ```yaml
-  - hall: "Hall #4"
+  - hall: "Adyar Lab"
     session: "<session-slug>"
     range: "10:00 AM – 11:30 AM · Hands-on Workshop"
     rowspan: 2

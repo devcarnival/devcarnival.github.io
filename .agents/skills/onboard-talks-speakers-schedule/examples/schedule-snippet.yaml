@@ -8,12 +8,12 @@
 
 # 2. For a Parallel Track Talk:
 # Under days -> [id: "day1" or "day2"] -> rows -> [matching time slot] -> cells:
-- hall: "Hall #3"
+- hall: "Guindy Hall"
   session: "architecting-resilient-multi-agent-ai-workflows"
 
 # 3. For an Extended / Hands-on Workshop:
 # Under days -> [id: "day1" or "day2"] -> rows -> [matching start time] -> cells:
-- hall: "Hall #4"
+- hall: "Adyar Lab"
   session: "architecting-resilient-multi-agent-ai-workflows"
   range: "10:00 AM – 11:30 AM · Hands-on Workshop"
   rowspan: 2

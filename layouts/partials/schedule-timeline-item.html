@@ -65,9 +65,6 @@
       {{ else if strings.Contains $lowerHt "enterprise" }}
         {{ $trackKey = "enterprise-ai" }}
         {{ $combinedTrack = printf "%s enterprise ai" $combinedTrack }}
-      {{ else if strings.Contains $lowerHt "engineering" }}
-        {{ $trackKey = "ai-engineering" }}
-        {{ $combinedTrack = printf "%s ai engineering" $combinedTrack }}
       {{ else if strings.Contains $lowerHt "workshop" }}
         {{ $trackKey = "ai-workshops" }}
         {{ $combinedTrack = printf "%s workshop hands-on" $combinedTrack }}
@@ -225,9 +222,6 @@
       {{ else if strings.Contains $lowerHt "enterprise" }}
         {{ $trackKey = "enterprise-ai" }}
         {{ $combinedPlaceholderTrack = printf "%s enterprise ai" $combinedPlaceholderTrack }}
-      {{ else if strings.Contains $lowerHt "engineering" }}
-        {{ $trackKey = "ai-engineering" }}
-        {{ $combinedPlaceholderTrack = printf "%s ai engineering" $combinedPlaceholderTrack }}
       {{ else if strings.Contains $lowerHt "workshop" }}
         {{ $trackKey = "ai-workshops" }}
         {{ $combinedPlaceholderTrack = printf "%s workshop hands-on" $combinedPlaceholderTrack }}

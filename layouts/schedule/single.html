@@ -42,20 +42,18 @@
           <select id="scheduleTrackFilter" class="dc-select" onchange="filterSchedule()">
             <option value="all">All Tracks &amp; Venues</option>
             <optgroup label="Tracks">
-              <option value="enterprise-ai">Enterprise AI (🏛️ Hall #1)</option>
-              <option value="aiops">AIOps Track (🏛️ Hall #2)</option>
-              <option value="ai-workshops">AI Workshops (🏛️ Hall #3)</option>
-              <option value="ai-engineering">AI Engineering Track (🏛️ Hall #4)</option>
-              <option value="aipedagogy">AIpedagogy Track · Day 1 (🏛️ Hall #5)</option>
-              <option value="aisecops">AISecOps Track · Day 2 (🏛️ Hall #5)</option>
+              <option value="enterprise-ai">Enterprise AI (🏛️ Guindy Hall)</option>
+              <option value="aiops">AIOps Track (🏛️ Taramani Hall)</option>
+              <option value="ai-workshops">AI Workshops (🏛️ Adyar Lab)</option>
+              <option value="aipedagogy">AIpedagogy Track · Day 1 (🏛️ Besant Hall)</option>
+              <option value="aisecops">AISecOps Track · Day 2 (🏛️ Besant Hall)</option>
               <option value="keynotes">Morning Keynotes (🏛️ Main Hall)</option>
             </optgroup>
             <optgroup label="Halls / Venues">
-              <option value="hall:Hall #1">🏛️ Hall #1</option>
-              <option value="hall:Hall #2">🏛️ Hall #2</option>
-              <option value="hall:Hall #3">🏛️ Hall #3</option>
-              <option value="hall:Hall #4">🏛️ Hall #4</option>
-              <option value="hall:Hall #5">🏛️ Hall #5</option>
+              <option value="hall:Guindy Hall">🏛️ Guindy Hall</option>
+              <option value="hall:Taramani Hall">🏛️ Taramani Hall</option>
+              <option value="hall:Adyar Lab">🏛️ Adyar Lab</option>
+              <option value="hall:Besant Hall">🏛️ Besant Hall</option>
               <option value="hall:main hall">🏛️ Main Hall (Keynotes)</option>
             </optgroup>
           </select>
@@ -267,7 +265,7 @@
         <div class="row g-2 g-md-3 mb-4 dc-venue-grid" id="{{ $day.id }}-venue-cards" role="tablist">
           {{/* Individual Hall Cards first */}}
           {{ range $hIndex, $hall := $day.halls }}
-            {{ $hallSlug := $hall.name | urlize }}
+            {{ $hallSlug := replace ($hall.name | urlize) "#" "" }}
             {{/* Count sessions/slots in this hall for this day */}}
             {{ $hallCount := 0 }}
             {{ range $day.rows }}
@@ -321,7 +319,7 @@
           {{/* Views: Individual Hall Timelines (First hall active by default) */}}
           {{ range $hIndex, $hall := $day.halls }}
             {{ $hallName := $hall.name }}
-            {{ $hallSlug := $hall.name | urlize }}
+            {{ $hallSlug := replace ($hall.name | urlize) "#" "" }}
             {{ $isFirstHall := eq $hIndex 0 }}
             <div class="dc-timeline-view {{ if $isFirstHall }}active{{ end }}" id="{{ $day.id }}-view-{{ $hallSlug }}" {{ if not $isFirstHall }}style="display:none;"{{ end }}>
               <div class="dc-timeline-view__header mb-3 p-3" style="background:var(--dc-surface-2);border:1px solid var(--dc-line);">
@@ -367,7 +365,7 @@
                   <h3 class="h5 mb-0 fw-bold" style="color:var(--dc-text);">🌐 All Parallel Halls &amp; Tracks</h3>
                 </div>
                 {{ with index $day.halls 0 }}
-                  <button type="button" class="btn btn-sm dc-mono" style="background:var(--dc-surface);color:var(--dc-cyan);border:1px solid var(--dc-line);" onclick="switchVenueTimeline('{{ $day.id }}', '{{ .name | urlize }}')">
+                  <button type="button" class="btn btn-sm dc-mono" style="background:var(--dc-surface);color:var(--dc-cyan);border:1px solid var(--dc-line);" onclick="switchVenueTimeline('{{ $day.id }}', '{{ replace (.name | urlize) "#" "" }}')">
                     &larr; Back to {{ .name }}
                   </button>
                 {{ end }}
@@ -479,7 +477,6 @@
       .replace(/ai[\s-_]*pedagogy/g, 'aipedagogy')
       .replace(/ai[\s-_]*sec[\s-_]*ops/g, 'aisecops')
       .replace(/ai[\s-_]*ops/g, 'aiops')
-      .replace(/ai[\s-_]*eng[a-z]*/g, 'aiengineering')
       .replace(/enterprise[\s-_]*ai/g, 'enterpriseai');
   }
 
