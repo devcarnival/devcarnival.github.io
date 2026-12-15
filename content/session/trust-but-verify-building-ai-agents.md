@@ -4,7 +4,7 @@ slug: "trust-but-verify-building-ai-agents"
 speakers:
   - "abdul-salam"
 communities:
-  - "cybervattam"
+  - "tamilnadu-java-user-group"
 years: ["2027"]
 track: "Building AI-Powered Applications"
 session_type: "Workshop"
