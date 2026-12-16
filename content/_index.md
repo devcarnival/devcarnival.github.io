@@ -71,8 +71,6 @@ stats:
     label: "Parallel Tracks"
   - num: "45+"
     label: "Talks"
-  - num: "3"
-    label: "Keynote Speakers"
   - num: "Dev Room"
     label: "Hands-on Workshop"
   - num: "5"
