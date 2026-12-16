@@ -8,6 +8,7 @@
     <p class="dc-section-lead mx-auto">{{ $sched.header.lead }}</p>
     <div class="d-flex justify-content-center flex-wrap gap-2 mt-3">
       <span class="meta-badge">{{ $sched.header.badge }}</span>
+      <a class="meta-badge text-decoration-none" href="{{ "" | relURL }}#venue">📍 Ramakrishna Mission Vivekananda College (Autonomous), Chennai</a>
       <a class="meta-badge text-decoration-none" href="{{ $sched.header.speakers_link | relURL }}">Meet the Speakers &rarr;</a>
     </div>
   </div>
@@ -42,19 +43,18 @@
           <select id="scheduleTrackFilter" class="dc-select" onchange="filterSchedule()">
             <option value="all">All Tracks &amp; Venues</option>
             <optgroup label="Tracks">
-              <option value="enterprise-ai">Enterprise AI (🏛️ Guindy Hall)</option>
-              <option value="aiops">AIOps Track (🏛️ Taramani Hall)</option>
-              <option value="ai-workshops">AI Workshops (🏛️ Adyar Lab)</option>
-              <option value="aipedagogy">AIpedagogy Track · Day 1 (🏛️ Besant Hall)</option>
-              <option value="aisecops">AISecOps Track · Day 2 (🏛️ Besant Hall)</option>
-              <option value="keynotes">Morning Keynotes (🏛️ Main Hall)</option>
+              <option value="enterprise-ai">Enterprise AI (🏛️ Subramania Bharathi Hall)</option>
+              <option value="aiops">AIOps Track (🏛️ Sarada Hall)</option>
+              <option value="ai-workshops">AI Workshops (🏛️ NVS Lecture Hall (G-23))</option>
+              <option value="aipedagogy">AIpedagogy Track · Day 1 (🏛️ G-01 Classroom)</option>
+              <option value="aisecops">AISecOps Track · Day 2 (🏛️ G-01 Classroom)</option>
+              <option value="keynotes">Morning Keynotes (🏛️ Subramania Bharathi Hall)</option>
             </optgroup>
             <optgroup label="Halls / Venues">
-              <option value="hall:Guindy Hall">🏛️ Guindy Hall</option>
-              <option value="hall:Taramani Hall">🏛️ Taramani Hall</option>
-              <option value="hall:Adyar Lab">🏛️ Adyar Lab</option>
-              <option value="hall:Besant Hall">🏛️ Besant Hall</option>
-              <option value="hall:main hall">🏛️ Main Hall (Keynotes)</option>
+              <option value="hall:Subramania Bharathi Hall">🏛️ Subramania Bharathi Hall</option>
+              <option value="hall:Sarada Hall">🏛️ Sarada Hall</option>
+              <option value="hall:NVS Lecture Hall (G-23)">🏛️ NVS Lecture Hall (G-23)</option>
+              <option value="hall:G-01 Classroom">🏛️ G-01 Classroom</option>
             </optgroup>
           </select>
         </div>
@@ -115,6 +115,7 @@
 
       {{/* Keynotes */}}
       {{ with $day.keynotes }}
+      {{ $keynoteVenue := .venue | default "Subramania Bharathi Hall" }}
       <div class="dc-panel mb-4 dc-sched-keynotes-panel">
         <h2 class="dc-sched__bar">
           <span class="dc-panel__dots" aria-hidden="true"><i></i><i></i><i></i></span>
@@ -164,10 +165,10 @@
                  data-title="{{ lower $kTitle }}"
                  data-speakers="{{ lower (delimit $kSpeakers " ") }}"
                  data-company="{{ lower (delimit $kCompanies " ") }}"
-                 data-track="keynote main hall morning keynotes"
+                 data-track="keynote {{ lower $keynoteVenue }} morning keynotes"
                  data-track-key="keynotes"
-                 data-hall="main hall"
-                 data-hall-slug="main-hall"
+                 data-hall="{{ lower $keynoteVenue }}"
+                 data-hall-slug="{{ $keynoteVenue | urlize }}"
                  data-type="keynote"
                  data-summary="{{ lower $kSummary }}">
               <div class="p-3 h-100 d-flex flex-column" style="background:var(--dc-surface-2);border:1px solid var(--dc-line)">
@@ -524,7 +525,7 @@
     // View auto-switch:
     if (track.startsWith('hall:')) {
       var hallTarget = track.replace('hall:', '').trim();
-      var hallSlug = hallTarget.toLowerCase().replace(/[^a-z0-9]+/g, '-');
+      var hallSlug = hallTarget.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-+|-+$/g, '');
       switchVenueTimeline(dayId, hallSlug);
     } else if (isFiltering) {
       var currentActiveBtn = activePane.querySelector('.dc-venue-card.active');
