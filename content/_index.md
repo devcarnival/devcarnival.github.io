@@ -1,6 +1,6 @@
 ---
 title: "DevCarnival | Technology. People. Purpose."
-description: "DevCarnival is a two-day developer-focused technology festival in Chennai (Jan 8–9, 2027) uniting developers, tech communities, students, researchers, and industry for parallel tracks, talks, workshops, and Tech Pavilion."
+description: "DevCarnival is a two-day developer-focused technology festival in Chennai (Jan 8–9, 2027) uniting developers, tech communities, students, researchers, and industry for parallel tracks, talks, and hands-on Dev Room workshops."
 keywords:
   - "DevCarnival"
   - "DevCarnival Chennai"
@@ -8,7 +8,7 @@ keywords:
   - "Chennai Developer Festival 2027"
   - "Tech Talks Chennai"
   - "AI Conference India"
-  - "Tech Pavilion"
+  - "Hands-on Workshops"
 
 # --- pinned hero: narrative beats over the frame sequence -------------------
 # start/end are fractions of scroll progress through the 350vh hero track.
@@ -28,9 +28,9 @@ hero_beats:
     accent: "purple"
     start: 0.21
     end: 0.45
-  - title: "The Tech Pavilion."
-    subtitle: "Hands-on space featuring 100+ technology projects, developer tools, and real-world implementations."
-    tag: "pavilion/hands-on"
+  - title: "Hands-on Workshop · Dev Room."
+    subtitle: "Interactive, guided coding workshops and live engineering labs with real-world developer tools."
+    tag: "dev-room/workshops"
     side: "right"
     accent: "cyan"
     start: 0.46
@@ -59,20 +59,22 @@ event:
 pillars:
   - title: "Parallel Tech Tracks"
     description: "Deep-dive tech talks and workshops spread across multiple parallel tracks covering AI, cloud-native technologies, backend and full-stack engineering, DevOps, software testing & UI quality, Java, and emerging technologies."
-  - title: "Hands-on Tech Pavilion"
-    description: "Explore and interact with 100+ technology projects, developer tools, community initiatives, and real-world implementations—connecting learning from talks with practical technology experiences."
+  - title: "Hands-on Workshop · Dev Room"
+    description: "Participate in practical, guided workshops in our dedicated Dev Room—building with modern AI, cloud-native tools, and real-world engineering workflows alongside practitioners."
   - title: "Shared Learning Ecosystem"
     description: "Bringing together developers, technology communities, students, researchers, and industry professionals to bridge insights, foster mentorship, and elevate engineering craft."
 
 stats:
   - num: "2"
     label: "Days"
-  - num: "8+"
+  - num: "4+"
     label: "Parallel Tracks"
-  - num: "50+"
-    label: "Talks & Workshops"
-  - num: "100+"
-    label: "Pavilion Projects"
+  - num: "45+"
+    label: "Talks"
+  - num: "3"
+    label: "Keynote Speakers"
+  - num: "Dev Room"
+    label: "Hands-on Workshop"
   - num: "5"
     label: "Audience Spheres"
 

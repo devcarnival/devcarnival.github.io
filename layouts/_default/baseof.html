@@ -22,7 +22,7 @@
 
 {{/* 1. Dynamic Variables Setup */}}
 {{ $siteName := .Site.Title }}
-{{ $defaultDesc := "DevCarnival is a two-day global developer tech festival in Chennai uniting industry, developers, students, and academia for talks, workshops, and hands-on Tech Pavilion." }}
+{{ $defaultDesc := "DevCarnival is a two-day global developer tech festival in Chennai uniting industry, developers, students, and academia for talks and hands-on workshops." }}
 {{ $title := cond .IsHome (printf "%s — Chennai Tech Festival 2027 | Technology. People. Purpose." $siteName) (printf "%s | %s" .Title $siteName) }}
 {{ $rawDesc := .Description | default .Summary | default .Site.Params.description | default $defaultDesc | plainify }}
 {{ $description := $rawDesc }}

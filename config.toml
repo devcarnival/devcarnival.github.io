@@ -10,7 +10,7 @@ buildFuture = true
   filename = "sitemap.xml"
 
 [params]
-  description = "DevCarnival is a two-day global developer tech festival in Chennai (Jan 8–9, 2027) uniting industry, developers, students, and academia for tech talks, workshops, and hands-on Tech Pavilion."
+  description = "DevCarnival is a two-day global developer tech festival in Chennai (Jan 8–9, 2027) uniting industry, developers, students, and academia for tech talks and hands-on Dev Room workshops."
   keywords = [
     "DevCarnival",
     "Dev Carnival",
@@ -20,7 +20,7 @@ buildFuture = true
     "Developer Conference India",
     "AI Conference Chennai",
     "Cloud Native Chennai",
-    "Tech Pavilion",
+    "Hands-on Workshops",
     "Software Engineering Festival"
   ]
   github = "https://github.com/devcarnival"
@@ -44,17 +44,13 @@ buildFuture = true
     url = "/schedule"
     weight = 2
   [[menu.main]]
-    name = "Tech Pavilion"
-    url = "/projects"
-    weight = 3
-  [[menu.main]]
     name = "Community"
     url = "/communities"
-    weight = 4
+    weight = 3
   [[menu.main]]
     name = "Venue"
     url = "/#venue"
-    weight = 5
+    weight = 4
 
 [taxonomies]
   tag = "tags"
