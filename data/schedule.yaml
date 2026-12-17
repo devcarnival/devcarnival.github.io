@@ -30,7 +30,7 @@ days:
   - name: G-01 Classroom
     sub: (AIpedagogy Track)
   rows:
-  - time: 10:00 AM – 10:45 AM
+  - time: 10:00 AM – 10:40 AM
     cells:
     - hall: Subramania Bharathi Hall
       session: agentic-patterns-with-spring-ai
@@ -38,15 +38,15 @@ days:
       session: whats-inside-a-container-image-run-it-on-three-runtimes-and-find-out
     - hall: NVS Lecture Hall (G-23)
       session: connecting-the-dots-knowledge-context-and-procedural-graphs-made-simple
-      range: 10:00 AM – 11:40 AM · Hands-on Workshop
+      range: 10:00 AM – 11:25 AM · Hands-on Workshop
       rowspan: 2
     - hall: G-01 Classroom
       session: open-source-eda-with-esim
   - is_break: true
-    time: 10:45 AM – 10:55 AM
+    time: 10:40 AM – 10:45 AM
     icon: 🔄
-    text: Buffer & Speaker Transition (10 Mins)
-  - time: 10:55 AM – 11:40 AM
+    text: Buffer & Speaker Transition (5 Mins)
+  - time: 10:45 AM – 11:25 AM
     cells:
     - hall: Subramania Bharathi Hall
       session: software-development-in-the-age-of-ai
@@ -57,10 +57,10 @@ days:
       speaker: Samir Kamerkar & Sathish Kumar Thiyagarajan
       meta: Software Engineering in the World of AI (Q&A / Backup Session)
   - is_break: true
-    time: 11:40 AM – 11:55 AM
+    time: 11:25 AM – 11:40 AM
     icon: ☕
     text: Morning Tea Break (15 Mins)
-  - time: 11:55 AM – 12:40 PM
+  - time: 11:40 AM – 12:20 PM
     cells:
     - hall: Subramania Bharathi Hall
       session: from-prompt-to-patch-how-ai-coding-agents-work
@@ -68,16 +68,16 @@ days:
       session: every-token-has-an-owner-inference-cost-as-a-platform-feature
     - hall: NVS Lecture Hall (G-23)
       session: your-ai-engineering-team-in-a-box-build-collaborative-agents-that-plan-code-and-review
-      range: 11:55 AM – 01:35 PM · Hands-on Workshop
+      range: 11:40 AM – 01:05 PM · Hands-on Workshop
       rowspan: 2
     - hall: G-01 Classroom
       title: Algorithms and AI
       meta: Covering Assessments and Evaluation in the AI World
   - is_break: true
-    time: 12:40 PM – 12:50 PM
+    time: 12:20 PM – 12:25 PM
     icon: 🔄
-    text: Buffer & Speaker Transition (10 Mins)
-  - time: 12:50 PM – 01:35 PM
+    text: Buffer & Speaker Transition (5 Mins)
+  - time: 12:25 PM – 01:05 PM
     cells:
     - hall: Subramania Bharathi Hall
       session: when-agents-become-the-users
@@ -88,10 +88,10 @@ days:
       speaker: Prof. Bhaskar
       meta: AI Pedagogy Talk
   - is_break: true
-    time: 01:35 PM – 02:20 PM
+    time: 01:05 PM – 01:50 PM
     icon: 🍃
     text: Lunch Break (45 Mins)
-  - time: 02:20 PM – 03:05 PM
+  - time: 01:50 PM – 02:30 PM
     cells:
     - hall: Subramania Bharathi Hall
       session: the-ai-native-developer
@@ -99,17 +99,17 @@ days:
       session: the-energy-bill-of-a-prompt
     - hall: NVS Lecture Hall (G-23)
       session: trust-but-verify-building-ai-agents
-      range: 02:20 PM – 04:00 PM · Hands-on Workshop
+      range: 01:50 PM – 03:15 PM · Hands-on Workshop
       rowspan: 2
     - hall: G-01 Classroom
       title: Industry Expectation (Internships & Jobs)
       speaker: Rajendran Dandapani
       meta: AI Pedagogy Talk
   - is_break: true
-    time: 03:05 PM – 03:15 PM
+    time: 02:30 PM – 02:35 PM
     icon: 🔄
-    text: Buffer & Speaker Transition (10 Mins)
-  - time: 03:15 PM – 04:00 PM
+    text: Buffer & Speaker Transition (5 Mins)
+  - time: 02:35 PM – 03:15 PM
     cells:
     - hall: Subramania Bharathi Hall
       session: java-apis-to-ai-agents
@@ -119,15 +119,27 @@ days:
       title: Journey from Professor to Professional
       meta: AI Pedagogy Talk
   - is_break: true
-    time: 04:00 PM – 04:15 PM
+    time: 03:15 PM – 03:30 PM
     icon: ☕
     text: Evening Tea Break (15 Mins)
-  - time: 04:15 PM – 05:00 PM
+  - time: 03:30 PM – 04:10 PM
     cells:
+    - hall: Subramania Bharathi Hall
+      session: algo-thinking-in-ai-world
+    - hall: Sarada Hall
+      session: sound-you-hear-and-the-engineering-behind-it
+    - hall: NVS Lecture Hall (G-23)
+      title: Workshop 4B — TBA
+      meta: Hands-on Workshop · Applied AI Lab
+      range: 03:30 PM – 04:10 PM · Hands-on Workshop
     - hall: G-01 Classroom
       title: 'Workshop: Curriculum Design / Panel Discussion'
       meta: Hands-on Workshop & Panel Discussion
-      range: 04:15 PM – 05:00 PM · Hands-on Workshop
+      range: 03:30 PM – 04:10 PM · Hands-on Workshop
+  - is_break: true
+    time: 04:10 PM – 04:15 PM
+    icon: 🔄
+    text: Hall Wrap-up & Transition (5 Mins)
   - is_break: true
     time: 04:15 PM – 05:20 PM
     icon: 🎉
@@ -154,7 +166,7 @@ days:
   - name: G-01 Classroom
     sub: (AISecOps Track)
   rows:
-  - time: 10:00 AM – 10:45 AM
+  - time: 10:00 AM – 10:40 AM
     cells:
     - hall: Subramania Bharathi Hall
       session: the-agent-said-it-succeeded-database-says-otherwise
@@ -162,15 +174,15 @@ days:
       session: from-dashboards-to-dialogue
     - hall: NVS Lecture Hall (G-23)
       session: build-patch-ship-securing-containers-with-cloud-native-buildpacks
-      range: 10:00 AM – 11:40 AM · Hands-on Workshop
+      range: 10:00 AM – 11:25 AM · Hands-on Workshop
       rowspan: 2
     - hall: G-01 Classroom
       session: enterprise-quantum-safe-computing
   - is_break: true
-    time: 10:45 AM – 10:55 AM
-    icon: ☕
-    text: Morning Tea Break (10 Mins)
-  - time: 10:55 AM – 11:40 AM
+    time: 10:40 AM – 10:45 AM
+    icon: 🔄
+    text: Buffer & Speaker Transition (5 Mins)
+  - time: 10:45 AM – 11:25 AM
     cells:
     - hall: Subramania Bharathi Hall
       session: leveraging-enterprise-context-brain
@@ -179,10 +191,10 @@ days:
     - hall: G-01 Classroom
       session: from-vulnerability-to-explanatory-patch
   - is_break: true
-    time: 11:40 AM – 11:50 AM
-    icon: 🔄
-    text: Buffer & Speaker Transition (10 Mins)
-  - time: 11:50 AM – 12:35 PM
+    time: 11:25 AM – 11:40 AM
+    icon: ☕
+    text: Morning Tea Break (15 Mins)
+  - time: 11:40 AM – 12:20 PM
     cells:
     - hall: Subramania Bharathi Hall
       session: building-durable-ai-agents-from-scratch
@@ -190,54 +202,70 @@ days:
       session: nullable-is-not-a-user-word-what-building-fast-still-misses
     - hall: NVS Lecture Hall (G-23)
       session: ai-data-strategy-with-mongodb
-      range: 11:50 AM – 01:20 PM · Hands-on Workshop
+      range: 11:40 AM – 01:05 PM · Hands-on Workshop
+      rowspan: 2
     - hall: G-01 Classroom
       session: enhancing-ai-robustness-through-security-and-privacy-by-design
   - is_break: true
-    time: 12:35 PM – 01:25 PM
-    icon: 🍃
-    text: Lunch Break (50 Mins)
-  - time: 01:25 PM – 02:10 PM
+    time: 12:20 PM – 12:25 PM
+    icon: 🔄
+    text: Buffer & Speaker Transition (5 Mins)
+  - time: 12:25 PM – 01:05 PM
     cells:
     - hall: Subramania Bharathi Hall
       session: from-demo-to-dependable-journey-of-taking-ai-from-experiment-to-enterprise-scale
     - hall: Sarada Hall
       title: Talk 4C
       meta: 'AI Observability: Telemetry to Root-Cause Reasoning'
-    - hall: NVS Lecture Hall (G-23)
-      session: agentops-quantum-an-adaptive-optimization-agent
-      range: 01:25 PM – 03:05 PM · Hands-on Workshop
-      rowspan: 2
     - hall: G-01 Classroom
       session: live-data-poisoning-and-backdoor-attacks
   - is_break: true
-    time: 02:10 PM – 02:20 PM
-    icon: 🔄
-    text: Buffer & Speaker Transition (10 Mins)
-  - time: 02:20 PM – 03:05 PM
+    time: 01:05 PM – 01:50 PM
+    icon: 🍃
+    text: Lunch Break (45 Mins)
+  - time: 01:50 PM – 02:30 PM
     cells:
     - hall: Subramania Bharathi Hall
       session: ai-without-the-cloud-building-local-ai-applications-with-microsoft-foundry-local
     - hall: Sarada Hall
       session: local-first-office-agents
+    - hall: NVS Lecture Hall (G-23)
+      session: agentops-quantum-an-adaptive-optimization-agent
+      range: 01:50 PM – 03:15 PM · Hands-on Workshop
+      rowspan: 2
     - hall: G-01 Classroom
       session: securing-the-ai-stack
   - is_break: true
-    time: 03:05 PM – 03:25 PM
-    icon: ☕
-    text: Evening Tea Break (20 Mins)
-  - time: 03:25 PM – 04:10 PM
+    time: 02:30 PM – 02:35 PM
+    icon: 🔄
+    text: Buffer & Speaker Transition (5 Mins)
+  - time: 02:35 PM – 03:15 PM
     cells:
     - hall: Subramania Bharathi Hall
       session: from-data-to-meaning-the-role-of-ontology-in-artificial-intelligence
     - hall: Sarada Hall
       title: Talk 6C
       meta: 'Platform Engineering: Self-Service AIOps Foundations'
-    - hall: NVS Lecture Hall (G-23)
-      session: engineering-harness-for-enterprise-applications
-      range: 03:25 PM – 04:55 PM · Hands-on Workshop
     - hall: G-01 Classroom
       session: from-code-to-detection
+  - is_break: true
+    time: 03:15 PM – 03:30 PM
+    icon: ☕
+    text: Evening Tea Break (15 Mins)
+  - time: 03:30 PM – 04:10 PM
+    cells:
+    - hall: Subramania Bharathi Hall
+      title: Talk 7A — TBA
+      meta: Enterprise AI Architecture & Governance
+    - hall: Sarada Hall
+      title: Talk 7C — TBA
+      meta: AIOps & Cloud-Native Reliability
+    - hall: NVS Lecture Hall (G-23)
+      session: engineering-harness-for-enterprise-applications
+      range: 03:30 PM – 04:55 PM · Hands-on Workshop
+    - hall: G-01 Classroom
+      title: Talk 7D — TBA
+      meta: AISecOps & Threat Resilience
   - is_break: true
     time: 04:10 PM – 04:20 PM
     icon: 🔄
