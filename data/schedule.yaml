@@ -215,10 +215,7 @@ days:
   - time: 10:00 AM – 10:40 AM
     cells:
     - hall: Subramania Bharathi Hall
-      title: Azul Sponsored Talk — TBA
-      meta: Sponsored Session · Talk Details Coming Soon
-      logo: images/sponsors/azul.svg
-      logo_alt: Azul
+      session: eliminating-java-warmup-delays-fast-startup-and-peak-performance-with-azul-readynow
     - hall: Sarada Hall
       session: from-dashboards-to-dialogue
     - hall: NVS Lecture Hall (G-23)
