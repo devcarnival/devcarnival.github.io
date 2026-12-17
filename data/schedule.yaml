@@ -374,8 +374,7 @@ days:
   - time: 04:15 PM – 04:55 PM
     cells:
     - hall: NVS Lecture Hall (G-23)
-      title: Talk 4B — TBA
-      meta: Session to be announced
+      session: turn-off-the-wi-fi-shipping-ai-features-with-the-model-already-in-your-browser
   - is_break: true
     time: 04:20 PM – 05:20 PM
     icon: 🤝
