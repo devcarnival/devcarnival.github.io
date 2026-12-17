@@ -164,9 +164,7 @@ days:
     - hall: Sarada Hall
       session: sound-you-hear-and-the-engineering-behind-it
     - hall: NVS Lecture Hall (G-23)
-      title: Workshop 4B — TBA
-      meta: Hands-on Workshop · Applied AI Lab
-      range: 03:30 PM – 04:10 PM · Hands-on Workshop
+      session: role-of-technology
   - time: 03:50 PM – 05:30 PM
     cells:
     - hall: G-01 Classroom
@@ -179,12 +177,25 @@ days:
     text: Hall Wrap-up & Transition (5 Mins)
     exclude_halls:
     - G-01 Classroom
+    - NVS Lecture Hall (G-23)
+  - is_break: true
+    time: 04:10 PM – 04:15 PM
+    icon: 🔄
+    text: Buffer & Speaker Transition (5 Mins)
+    only_halls:
+    - NVS Lecture Hall (G-23)
+  - time: 04:15 PM – 04:55 PM
+    cells:
+    - hall: NVS Lecture Hall (G-23)
+      title: Talk 4B — TBA
+      meta: Session to be announced
   - is_break: true
     time: 04:15 PM – 05:20 PM
     icon: 🎉
     text: Valedictory, Networking & Day 1 Wrap-up (65 Mins)
     exclude_halls:
     - G-01 Classroom
+    - NVS Lecture Hall (G-23)
   - time: 05:30 PM – 06:00 PM
     cells:
     - hall: G-01 Classroom
