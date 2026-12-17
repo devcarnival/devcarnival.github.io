@@ -284,8 +284,7 @@ days:
     - hall: Subramania Bharathi Hall
       session: from-demo-to-dependable-journey-of-taking-ai-from-experiment-to-enterprise-scale
     - hall: Sarada Hall
-      title: Talk 4C
-      meta: 'AI Observability: Telemetry to Root-Cause Reasoning'
+      session: your-next-react-performance-engineer-is-an-ai-agent
   - is_break: true
     time: 12:35 PM – 01:25 PM
     icon: 🍃
