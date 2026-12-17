@@ -215,7 +215,10 @@ days:
   - time: 10:00 AM – 10:40 AM
     cells:
     - hall: Subramania Bharathi Hall
-      session: the-agent-said-it-succeeded-database-says-otherwise
+      title: Azul Sponsored Talk — TBA
+      meta: Sponsored Session · Talk Details Coming Soon
+      logo: images/sponsors/azul.svg
+      logo_alt: Azul
     - hall: Sarada Hall
       session: from-dashboards-to-dialogue
     - hall: NVS Lecture Hall (G-23)
@@ -354,10 +357,7 @@ days:
   - time: 03:30 PM – 04:10 PM
     cells:
     - hall: Subramania Bharathi Hall
-      title: Azul Sponsored Talk — TBA
-      meta: Sponsored Session · Talk Details Coming Soon
-      logo: images/sponsors/azul.svg
-      logo_alt: Azul
+      session: the-agent-said-it-succeeded-database-says-otherwise
     - hall: Sarada Hall
       session: open-source-eda-with-esim
     - hall: NVS Lecture Hall (G-23)
