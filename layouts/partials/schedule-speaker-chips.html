@@ -1,0 +1,48 @@
+{{/* Renders clickable speaker avatar chips for a slice of speaker slugs */}}
+<div class="dc-timeline-speakers">
+  {{ range . }}
+    {{ $spSlug := . }}
+    {{ $pPage := site.GetPage (printf "people/%s.md" $spSlug) }}
+    {{ if not $pPage }}
+      {{ $pPage = site.GetPage (printf "people/%s" $spSlug) }}
+    {{ end }}
+    {{ with $pPage }}
+      {{ $imgSrc := "" }}
+      {{ with .Params.image }}
+        {{ $imgSrc = . | relURL }}
+      {{ else }}
+        {{ with .Params.images }}
+          {{ $imgSrc = (index . 0) | relURL }}
+        {{ else }}
+          {{ with .Params.socials.github }}
+            {{ $imgSrc = printf "https://github.com/%s.png?size=100" . }}
+          {{ end }}
+        {{ end }}
+      {{ end }}
+      <a href="{{ .RelPermalink }}" class="dc-timeline-speaker-chip text-decoration-none">
+        {{ if $imgSrc }}
+          <img src="{{ $imgSrc }}" alt="{{ .Title }}" class="dc-timeline-speaker-avatar" loading="lazy">
+        {{ else }}
+          <span class="dc-timeline-speaker-avatar dc-timeline-speaker-avatar--fallback">{{ substr .Title 0 1 }}</span>
+        {{ end }}
+        <span class="dc-timeline-speaker-info">
+          <span class="dc-timeline-speaker-name">{{ .Title }}</span>
+          {{ with .Params.company }}
+            <span class="dc-timeline-speaker-company">{{ . }}</span>
+          {{ else }}
+            {{ with .Params.designation }}
+              <span class="dc-timeline-speaker-company">{{ . }}</span>
+            {{ end }}
+          {{ end }}
+        </span>
+      </a>
+    {{ else }}
+      <span class="dc-timeline-speaker-chip">
+        <span class="dc-timeline-speaker-avatar dc-timeline-speaker-avatar--fallback">🎙️</span>
+        <span class="dc-timeline-speaker-info">
+          <span class="dc-timeline-speaker-name">{{ $spSlug }}</span>
+        </span>
+      </span>
+    {{ end }}
+  {{ end }}
+</div>

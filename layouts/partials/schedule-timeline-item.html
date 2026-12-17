@@ -123,53 +123,7 @@
 
             {{/* Speakers with avatar and link to people profile */}}
             {{ with .Params.speakers }}
-              <div class="dc-timeline-speakers">
-                {{ range . }}
-                  {{ $spSlug := . }}
-                  {{ $pPage := site.GetPage (printf "people/%s.md" $spSlug) }}
-                  {{ if not $pPage }}
-                    {{ $pPage = site.GetPage (printf "people/%s" $spSlug) }}
-                  {{ end }}
-                  {{ with $pPage }}
-                    {{ $imgSrc := "" }}
-                    {{ with .Params.image }}
-                      {{ $imgSrc = . | relURL }}
-                    {{ else }}
-                      {{ with .Params.images }}
-                        {{ $imgSrc = (index . 0) | relURL }}
-                      {{ else }}
-                        {{ with .Params.socials.github }}
-                          {{ $imgSrc = printf "https://github.com/%s.png?size=100" . }}
-                        {{ end }}
-                      {{ end }}
-                    {{ end }}
-                    <a href="{{ .RelPermalink }}" class="dc-timeline-speaker-chip text-decoration-none">
-                      {{ if $imgSrc }}
-                        <img src="{{ $imgSrc }}" alt="{{ .Title }}" class="dc-timeline-speaker-avatar" loading="lazy">
-                      {{ else }}
-                        <span class="dc-timeline-speaker-avatar dc-timeline-speaker-avatar--fallback">{{ substr .Title 0 1 }}</span>
-                      {{ end }}
-                      <span class="dc-timeline-speaker-info">
-                        <span class="dc-timeline-speaker-name">{{ .Title }}</span>
-                        {{ with .Params.company }}
-                          <span class="dc-timeline-speaker-company">{{ . }}</span>
-                        {{ else }}
-                          {{ with .Params.designation }}
-                            <span class="dc-timeline-speaker-company">{{ . }}</span>
-                          {{ end }}
-                        {{ end }}
-                      </span>
-                    </a>
-                  {{ else }}
-                    <span class="dc-timeline-speaker-chip">
-                      <span class="dc-timeline-speaker-avatar dc-timeline-speaker-avatar--fallback">🎙️</span>
-                      <span class="dc-timeline-speaker-info">
-                        <span class="dc-timeline-speaker-name">{{ $spSlug }}</span>
-                      </span>
-                    </span>
-                  {{ end }}
-                {{ end }}
-              </div>
+              {{ partial "schedule-speaker-chips.html" . }}
             {{ end }}
 
             {{/* Description preview with expand toggle if long */}}
@@ -229,10 +183,32 @@
     {{ end }}
     {{ $isWs := or (strings.Contains (lower (or $slot.range "")) "workshop") (strings.Contains (lower (or $slot.meta "")) "workshop") (strings.Contains (lower (or $slot.title "")) "workshop") (eq $trackKey "ai-workshops") }}
     {{ $placeholderType := cond $isWs "workshop" "talk" }}
+    {{ $pSpeakers := slice }}
+    {{ $pCompanies := slice }}
+    {{ range $slot.speakers }}
+      {{ $spSlug := . }}
+      {{ $pPage := site.GetPage (printf "people/%s.md" $spSlug) }}
+      {{ if not $pPage }}
+        {{ $pPage = site.GetPage (printf "people/%s" $spSlug) }}
+      {{ end }}
+      {{ with $pPage }}
+        {{ $pSpeakers = $pSpeakers | append .Title }}
+        {{ with .Params.company }}
+          {{ $pCompanies = $pCompanies | append . }}
+        {{ else }}
+          {{ with .Params.designation }}
+            {{ $pCompanies = $pCompanies | append . }}
+          {{ end }}
+        {{ end }}
+      {{ else }}
+        {{ $pSpeakers = $pSpeakers | append $spSlug }}
+      {{ end }}
+    {{ end }}
+    {{ with $slot.speaker }}{{ $pSpeakers = $pSpeakers | append . }}{{ end }}
     <div class="dc-timeline-node schedule-item"
          data-title="{{ lower (or $slot.title "workshop") }}"
-         data-speakers="{{ lower (or $slot.speaker "") }}"
-         data-company=""
+         data-speakers="{{ lower (delimit $pSpeakers " ") }}"
+         data-company="{{ lower (delimit $pCompanies " ") }}"
          data-track="{{ lower $combinedPlaceholderTrack }}"
          data-track-key="{{ $trackKey }}"
          data-hall="{{ lower (or $slot.hall "") }}"
@@ -265,8 +241,12 @@
         </div>
         <div class="dc-timeline-card__body">
           <h3 class="dc-timeline-title text-reset">{{ $slot.title | default "Workshop" }}</h3>
-          {{ with $slot.speaker }}
-            <span class="dc-mono d-block mb-2" style="font-size:.82rem;color:var(--dc-cyan);">🎙️ {{ . }}</span>
+          {{ with $slot.speakers }}
+            {{ partial "schedule-speaker-chips.html" . }}
+          {{ else }}
+            {{ with $slot.speaker }}
+              <span class="dc-mono d-block mb-2" style="font-size:.82rem;color:var(--dc-cyan);">🎙️ {{ . }}</span>
+            {{ end }}
           {{ end }}
           {{ with $slot.meta }}
             <p class="dc-timeline-desc__text mb-0" style="color:var(--dc-text-dim);">

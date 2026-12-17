@@ -339,11 +339,20 @@
               <div class="dc-timeline">
                 {{ range $day.rows }}
                   {{ if .is_break }}
-                    <div class="dc-timeline-break">
-                      <span class="dc-timeline-break__icon" aria-hidden="true">{{ .icon }}</span>
-                      <span class="dc-timeline-break__time dc-mono">{{ .time }}</span>
-                      <span class="dc-timeline-break__title">{{ .text }}</span>
-                    </div>
+                    {{ $showBreak := true }}
+                    {{ with .only_halls }}
+                      {{ if not (in . $hallName) }}{{ $showBreak = false }}{{ end }}
+                    {{ end }}
+                    {{ with .exclude_halls }}
+                      {{ if in . $hallName }}{{ $showBreak = false }}{{ end }}
+                    {{ end }}
+                    {{ if $showBreak }}
+                      <div class="dc-timeline-break">
+                        <span class="dc-timeline-break__icon" aria-hidden="true">{{ .icon }}</span>
+                        <span class="dc-timeline-break__time dc-mono">{{ .time }}</span>
+                        <span class="dc-timeline-break__title">{{ .text }}</span>
+                      </div>
+                    {{ end }}
                   {{ else }}
                     {{ $rowTime := .time }}
                     {{ range .cells }}
@@ -377,10 +386,14 @@
             <div class="dc-timeline">
               {{ range $day.rows }}
                 {{ if .is_break }}
+                  {{ $breakText := .text }}
+                  {{ with .only_halls }}
+                    {{ $breakText = printf "%s (%s)" $breakText (delimit . ", ") }}
+                  {{ end }}
                   <div class="dc-timeline-break">
                     <span class="dc-timeline-break__icon" aria-hidden="true">{{ .icon }}</span>
                     <span class="dc-timeline-break__time dc-mono">{{ .time }}</span>
-                    <span class="dc-timeline-break__title">{{ .text }}</span>
+                    <span class="dc-timeline-break__title">{{ $breakText }}</span>
                   </div>
                 {{ else }}
                   {{ $rowTime := .time }}
