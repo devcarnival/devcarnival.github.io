@@ -164,7 +164,8 @@ days:
     - hall: Sarada Hall
       session: sound-you-hear-and-the-engineering-behind-it
     - hall: NVS Lecture Hall (G-23)
-      session: role-of-technology
+      session: engineering-harness-for-enterprise-applications
+      range: 03:30 PM – 04:55 PM · Hands-on Workshop
   - time: 03:50 PM – 05:30 PM
     cells:
     - hall: G-01 Classroom
@@ -178,17 +179,6 @@ days:
     exclude_halls:
     - G-01 Classroom
     - NVS Lecture Hall (G-23)
-  - is_break: true
-    time: 04:10 PM – 04:15 PM
-    icon: 🔄
-    text: Buffer & Speaker Transition (5 Mins)
-    only_halls:
-    - NVS Lecture Hall (G-23)
-  - time: 04:15 PM – 04:55 PM
-    cells:
-    - hall: NVS Lecture Hall (G-23)
-      title: Talk 4B — TBA
-      meta: Session to be announced
   - is_break: true
     time: 04:15 PM – 05:20 PM
     icon: 🎉
@@ -368,13 +358,27 @@ days:
     - hall: Sarada Hall
       session: open-source-eda-with-esim
     - hall: NVS Lecture Hall (G-23)
-      session: engineering-harness-for-enterprise-applications
-      range: 03:30 PM – 04:55 PM · Hands-on Workshop
+      session: role-of-technology
   - is_break: true
     time: 04:10 PM – 04:20 PM
     icon: 🔄
     text: Hall Wrap-up & Transition (10 Mins)
+    exclude_halls:
+    - NVS Lecture Hall (G-23)
+  - is_break: true
+    time: 04:10 PM – 04:15 PM
+    icon: 🔄
+    text: Buffer & Speaker Transition (5 Mins)
+    only_halls:
+    - NVS Lecture Hall (G-23)
+  - time: 04:15 PM – 04:55 PM
+    cells:
+    - hall: NVS Lecture Hall (G-23)
+      title: Talk 4B — TBA
+      meta: Session to be announced
   - is_break: true
     time: 04:20 PM – 05:20 PM
     icon: 🤝
     text: Networking Session & Community Connect (60 Mins)
+    exclude_halls:
+    - NVS Lecture Hall (G-23)
