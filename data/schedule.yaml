@@ -41,7 +41,7 @@ days:
   - time: 10:00 AM – 10:40 AM
     cells:
     - hall: Subramania Bharathi Hall
-      session: agentic-patterns-with-spring-ai
+      session: eliminating-java-warmup-delays-fast-startup-and-peak-performance-with-azul-readynow
     - hall: Sarada Hall
       session: whats-inside-a-container-image-run-it-on-three-runtimes-and-find-out
     - hall: NVS Lecture Hall (G-23)
@@ -215,7 +215,7 @@ days:
   - time: 10:00 AM – 10:40 AM
     cells:
     - hall: Subramania Bharathi Hall
-      session: eliminating-java-warmup-delays-fast-startup-and-peak-performance-with-azul-readynow
+      session: agentic-patterns-with-spring-ai
     - hall: Sarada Hall
       session: from-dashboards-to-dialogue
     - hall: NVS Lecture Hall (G-23)
