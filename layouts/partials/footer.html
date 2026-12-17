@@ -8,7 +8,7 @@
                     <span class="dc-brand__mark">Dev<em>Carnival</em></span>
                 </span>
                 <p class="dc-note mb-0">
-                    {{ with .Site.GetPage "/" }}{{ .Params.event.date }}<br>{{ .Params.event.location }}{{ end }}
+                    {{ with .Site.GetPage "/" }}{{ .Params.event.date }}<br><a href="{{ "" | relURL }}#venue" class="text-decoration-none" style="color: inherit;">{{ .Params.event.location }}</a>{{ end }}
                 </p>
             </div>
 
