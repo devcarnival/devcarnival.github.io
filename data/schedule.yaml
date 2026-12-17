@@ -354,10 +354,12 @@ days:
   - time: 03:30 PM – 04:10 PM
     cells:
     - hall: Subramania Bharathi Hall
-      session: open-source-eda-with-esim
+      title: Azul Sponsored Talk — TBA
+      meta: Sponsored Session · Talk Details Coming Soon
+      logo: images/sponsors/azul.svg
+      logo_alt: Azul
     - hall: Sarada Hall
-      title: Talk 7C — TBA
-      meta: AIOps & Cloud-Native Reliability
+      session: open-source-eda-with-esim
     - hall: NVS Lecture Hall (G-23)
       session: engineering-harness-for-enterprise-applications
       range: 03:30 PM – 04:55 PM · Hands-on Workshop

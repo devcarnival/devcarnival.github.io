@@ -240,6 +240,11 @@
           </div>
         </div>
         <div class="dc-timeline-card__body">
+          {{ with $slot.logo }}
+            <div class="dc-logo-chip mb-3">
+              <img src="{{ . | relURL }}" alt="{{ $slot.logo_alt | default $slot.title | default "Sponsor Logo" }}" width="120" height="32">
+            </div>
+          {{ end }}
           <h3 class="dc-timeline-title text-reset">{{ $slot.title | default "Workshop" }}</h3>
           {{ with $slot.speakers }}
             {{ partial "schedule-speaker-chips.html" . }}
