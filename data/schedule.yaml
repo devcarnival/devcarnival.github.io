@@ -64,7 +64,7 @@ days:
     - hall: Subramania Bharathi Hall
       session: software-development-in-the-age-of-ai
     - hall: Sarada Hall
-      session: kubernetes-meets-ai-agents
+      session: from-dashboards-to-dialogue
   - is_break: true
     time: 11:15 AM – 12:00 PM
     icon: ☕
@@ -218,7 +218,7 @@ days:
     - hall: Subramania Bharathi Hall
       session: agentic-patterns-with-spring-ai
     - hall: Sarada Hall
-      session: from-dashboards-to-dialogue
+      session: kubernetes-meets-ai-agents
     - hall: NVS Lecture Hall (G-23)
       session: build-patch-ship-securing-containers-with-cloud-native-buildpacks
       range: 10:00 AM – 11:25 AM · Hands-on Workshop
