@@ -162,7 +162,7 @@ days:
     - hall: Subramania Bharathi Hall
       session: algo-thinking-in-ai-world
     - hall: Sarada Hall
-      session: sound-you-hear-and-the-engineering-behind-it
+      session: llm-powered-ui-a-type-safe-approach-to-ai-generated-interfaces
     - hall: NVS Lecture Hall (G-23)
       session: engineering-harness-for-enterprise-applications
       range: 03:30 PM – 04:55 PM · Hands-on Workshop
@@ -333,8 +333,7 @@ days:
     - hall: Subramania Bharathi Hall
       session: from-data-to-meaning-the-role-of-ontology-in-artificial-intelligence
     - hall: Sarada Hall
-      title: Talk 6C
-      meta: 'Platform Engineering: Self-Service AIOps Foundations'
+      session: sound-you-hear-and-the-engineering-behind-it
   - is_break: true
     time: 03:05 PM – 03:25 PM
     icon: ☕
