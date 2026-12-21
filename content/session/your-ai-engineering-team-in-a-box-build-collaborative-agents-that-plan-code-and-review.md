@@ -8,7 +8,7 @@ communities:
 years: ["2027"]
 track: "AI Agents & Developer Productivity"
 session_type: "Workshop"
-duration: "90 mins"
+duration: "85 mins"
 ---
 
 What if you could build an AI engineering team where specialized agents collaborate to solve software development tasks—from planning and implementation to code review and testing?

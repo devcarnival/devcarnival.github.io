@@ -7,7 +7,7 @@ speakers:
 years: ["2027"]
 track: "AI & Future of Software"
 session_type: "Talk"
-duration: "45 mins"
+duration: "40 mins"
 ---
 
 What in our minds is considered sound? What separates music from noise? How did earlier technology capture, manipulate, and reproduce auditory signals, and how does modern digital signal processing achieve seamless acoustic experiences today?

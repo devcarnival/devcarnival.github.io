@@ -8,7 +8,7 @@ speakers:
 years: ["2027"]
 track: "AI Agents & Developer Productivity"
 session_type: "Talk"
-duration: "60 mins"
+duration: "40 mins"
 ---
 
 AI coding tools promise faster development, but their effectiveness depends on more than the underlying model. They need a reliable harness: clear instructions, relevant context, appropriate tools, automated checks, and fast feedback loops.

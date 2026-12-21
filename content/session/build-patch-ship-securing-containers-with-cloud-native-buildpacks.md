@@ -8,7 +8,7 @@ communities:
 years: ["2027"]
 track: "AI Security, Infrastructure & DevOps"
 session_type: "Workshop"
-duration: "90 mins"
+duration: "85 mins"
 ---
 
 As AI accelerates software development and vulnerability discovery, keeping container images secure and up to date is becoming increasingly critical. Managing brittle Dockerfiles across dozens or hundreds of services slows down patching and introduces inconsistent runtime baselines.

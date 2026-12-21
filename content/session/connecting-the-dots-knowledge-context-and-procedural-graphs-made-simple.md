@@ -9,7 +9,7 @@ communities:
 years: ["2027"]
 track: "Applied AI & Systems"
 session_type: "Workshop"
-duration: "90 mins"
+duration: "85 mins"
 ---
 
 Modern AI systems need more than vector similarity to make sound decisions. To produce dependable results in complex enterprise environments, intelligent agents must understand what things are, what situational context they operate within, and how to execute procedural workflows.

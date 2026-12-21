@@ -7,7 +7,7 @@ speakers:
 years: ["2027"]
 track: "AI Agents & Developer Productivity"
 session_type: "Talk"
-duration: "60 mins"
+duration: "40 mins"
 ---
 
 Spring AI makes it straightforward to integrate LLMs into Java applications. But what happens when you need more than a simple chatbot? Building real-world AI applications introduces universal engineering challenges: managing skyrocketing token budgets, preventing models from skipping steps in complex tasks, and orchestrating complex workflows.

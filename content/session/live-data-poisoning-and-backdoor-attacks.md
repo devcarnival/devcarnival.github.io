@@ -6,7 +6,7 @@ speakers:
 years: ["2027"]
 track: "AI Security, Infrastructure & DevOps"
 session_type: "Talk"
-duration: "30 mins"
+duration: "45 mins"
 communities:
   - "ai-sec-community"
   - "cybervattam"

@@ -9,7 +9,7 @@ communities:
 years: ["2027"]
 track: "AI Security, Infrastructure & DevOps"
 session_type: "Talk"
-duration: "45 mins"
+duration: "40 mins"
 ---
 
 Most developers have run `docker run` a hundred times. Fewer can say what a container image actually is, or why the same image runs unchanged on Docker, on a Kubernetes node, and on a Mac with Apple's open-source container tool.

@@ -8,7 +8,7 @@ communities:
 years: ["2027"]
 track: "AI Agents & Developer Productivity"
 session_type: "Talk"
-duration: "45 mins"
+duration: "40 mins"
 ---
 
 Diagnosing performance bottlenecks in modern React applications is notoriously iterative: engineers profile renders, trace unnecessary re-renders and heavy state updates, inspect bundle and runtime timings, apply targeted optimizations, and re-measure to verify real gains. Without live application context, AI coding assistants often guess at micro-optimizations rather than fixing the true bottleneck.

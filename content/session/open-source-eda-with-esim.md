@@ -6,7 +6,7 @@ speakers:
 years: ["2027"]
 track: "AI & Future of Software"
 session_type: "Talk"
-duration: "45 mins"
+duration: "40 mins"
 ---
 
 Have you ever wondered if you could design, simulate, and analyse electronic circuits using entirely open-source tools? This talk introduces **eSim**, an open-source Electronic Design Automation (EDA) tool developed by the FOSSEE Project at IIT Bombay.

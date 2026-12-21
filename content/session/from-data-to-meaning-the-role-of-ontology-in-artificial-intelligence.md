@@ -8,7 +8,7 @@ communities:
 years: ["2027"]
 track: "Applied AI & Systems"
 session_type: "Talk"
-duration: "45 mins"
+duration: "40 mins"
 ---
 
 Artificial Intelligence models are remarkably capable of processing statistical patterns, but without structured domain context, they struggle to truly understand the operational environments in which they function. While modern data platforms ingest and move millions of records into data lakes every second, raw tabular records fundamentally lack explicit semantic meaning.

@@ -9,7 +9,7 @@ communities:
 years: ["2027"]
 track: "Building AI-Powered Applications"
 session_type: "Workshop"
-duration: "90 mins"
+duration: "85 mins"
 ---
 
 Modern AI applications require more than calling a foundation model API—they depend on a cohesive data strategy that connects large language models (LLMs) with accurate, real-time, and domain-specific enterprise data. Fragmented databases, separate vector stores, and rigid schemas often slow down iteration and introduce operational complexity.

@@ -9,7 +9,7 @@ communities:
 years: ["2027"]
 track: "AI Security, Infrastructure & DevOps"
 session_type: "Talk"
-duration: "45 mins"
+duration: "40 mins"
 ---
 
 AI agents are rapidly moving beyond simple conversational chatbots to autonomous systems capable of observing environments, reasoning over complex telemetry, and executing remediation actions. But what happens when an AI agent is given operational responsibilities over production Kubernetes workloads?

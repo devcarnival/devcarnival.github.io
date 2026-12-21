@@ -8,7 +8,7 @@ communities:
 years: ["2027"]
 track: "AI Agents & Developer Productivity"
 session_type: "Talk"
-duration: "45 mins"
+duration: "40 mins"
 ---
 
 APIs have traditionally been designed for applications and developers. But as AI agents begin discovering tools, invoking services, and executing multi-step workflows, familiar API design assumptions deserve another look.

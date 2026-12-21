@@ -6,7 +6,7 @@ speakers:
 years: ["2027"]
 track: "Building AI-Powered Applications"
 session_type: "Talk"
-duration: "45 mins"
+duration: "40 mins"
 ---
 
 Traditional reporting is built around predefined dashboards, fixed metrics, and manual navigation. But what if users could simply ask the business question they have in mind and let the system determine how to answer it?

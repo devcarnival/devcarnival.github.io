@@ -8,7 +8,7 @@ communities:
 years: ["2027"]
 track: "AI Agents & Developer Productivity"
 session_type: "Talk"
-duration: "45 mins"
+duration: "40 mins"
 ---
 
 What happens between asking an AI coding agent to change a project and receiving a patch? This talk follows a representative agent workflow: gathering context, choosing tools, observing results, and deciding when to stop. We make those steps visible so developers can reason about the work behind the reassuring "done" message.

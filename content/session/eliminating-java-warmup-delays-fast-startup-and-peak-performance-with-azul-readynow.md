@@ -6,7 +6,7 @@ speakers:
 years: ["2027"]
 track: "Enterprise AI"
 session_type: "Talk"
-duration: "45 mins"
+duration: "40 mins"
 ---
 
 Enterprise Java applications deliver exceptional sustained throughput, yet they frequently suffer from a well-known operational bottleneck: slow startup and lengthy JVM warmup times. Before Just-In-Time (JIT) compilation gathers sufficient profiling data and optimizes hot execution paths, newly launched or autoscaled instances run in interpreted or sub-optimally compiled modes—resulting in latency spikes, degraded user experiences, and over-provisioned cloud capacity.

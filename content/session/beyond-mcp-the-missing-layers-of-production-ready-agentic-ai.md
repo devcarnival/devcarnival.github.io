@@ -8,7 +8,7 @@ communities:
 years: ["2027"]
 track: "AI Security, Infrastructure & DevOps"
 session_type: "Talk"
-duration: "45 mins"
+duration: "40 mins"
 ---
 
 Model Context Protocol (MCP) and modern LLM frameworks make it straightforward to run an agent prototype on a developer's laptop. Keeping that agent operational, secure, and financially viable in enterprise production—facing concurrent users, non-deterministic inputs, and real-world side effects—is a fundamentally harder engineering problem.

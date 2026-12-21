@@ -8,7 +8,7 @@ communities:
 years: ["2027"]
 track: "AI Security, Infrastructure & DevOps"
 session_type: "Talk"
-duration: "45 mins"
+duration: "40 mins"
 ---
 
 Everyone talks about the energy cost of training LLMs, but inference is now the dominant bill: it runs billions of times a day, and almost nobody measures it. This talk shows how to get real energy numbers instead of guesses. Using open-source tools like Zeus, CodeCarbon, and greenToken, we read GPU and CPU power counters (NVML, RAPL) live and compute joules per generated token for open-weight models running locally.

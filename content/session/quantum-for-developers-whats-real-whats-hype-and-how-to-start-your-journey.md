@@ -8,7 +8,7 @@ communities:
 years: ["2027"]
 track: "AI Security, Infrastructure & DevOps"
 session_type: "Talk"
-duration: "45 mins"
+duration: "40 mins"
 ---
 
 Quantum computing is moving from research papers into national missions and industry roadmaps, yet most engineers still don’t know where to start or what to believe. This talk cuts through the hype through the journey of an IBM Qiskit Advocate and student developer who learned quantum computing from scratch.

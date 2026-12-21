@@ -8,7 +8,7 @@ communities:
 years: ["2027"]
 track: "Applied AI & Systems"
 session_type: "Talk"
-duration: "45 mins"
+duration: "40 mins"
 ---
 
 What if your application could run AI directly on the user’s device without sending prompts or sensitive data to the cloud? In modern enterprise architectures, privacy constraints, compliance mandates, zero-connectivity requirements, and latency overheads often make continuous cloud LLM inference impractical.

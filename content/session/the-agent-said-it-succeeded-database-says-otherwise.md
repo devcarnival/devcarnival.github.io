@@ -6,7 +6,7 @@ speakers:
 years: ["2027"]
 track: "AI Agents & Developer Productivity"
 session_type: "Talk"
-duration: "45 mins"
+duration: "40 mins"
 ---
 
 An AI agent reports that it completed a task. The API returned a successful `200 OK`. The agent reasoning log says "done." But the production database tells an entirely different story.

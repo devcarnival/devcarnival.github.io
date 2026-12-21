@@ -9,7 +9,7 @@ communities:
 years: ["2027"]
 track: "Building AI-Powered Applications"
 session_type: "Talk"
-duration: "45 mins"
+duration: "40 mins"
 ---
 
 Chrome now ships a small AI model that runs directly on the user's own device. Web pages can summarize, translate, detect language, and extract structured data from text with no server, no API key, no per-request cost—and even with the Wi-Fi turned off.

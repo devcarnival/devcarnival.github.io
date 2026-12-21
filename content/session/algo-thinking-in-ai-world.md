@@ -6,7 +6,7 @@ speakers:
 years: ["2027"]
 track: "AI & Future of Software"
 session_type: "Talk"
-duration: "45 mins"
+duration: "40 mins"
 ---
 
 As Generative AI models write functions, autocomplete syntax, and generate code on demand, software engineering is undergoing its most profound transformation in decades. A question echoed across universities and engineering teams alike: **If AI can write the code, does algorithmic thinking still matter?**

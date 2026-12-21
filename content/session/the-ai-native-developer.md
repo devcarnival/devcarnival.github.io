@@ -8,7 +8,7 @@ speakers:
 years: ["2027"]
 track: "AI Agents & Developer Productivity"
 session_type: "Talk"
-duration: "45 mins"
+duration: "40 mins"
 ---
 
 Does your choice of programming language still matter if an AI is writing the code?

@@ -8,7 +8,7 @@ communities:
 years: ["2027"]
 track: "Building AI-Powered Applications"
 session_type: "Workshop"
-duration: "90 mins"
+duration: "85 mins"
 ---
 
 Every founder has built an AI demo that worked beautifully once. Far fewer have built one they'd let run unattended on Monday morning.

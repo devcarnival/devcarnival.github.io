@@ -8,7 +8,7 @@ communities:
 years: ["2027"]
 track: "AI Agents & Developer Productivity"
 session_type: "Talk"
-duration: "45 mins"
+duration: "40 mins"
 ---
 
 As software architecture transitions from human-driven UI clicks to autonomous AI agent swarms, our underlying data tier faces an unprecedented paradigm shift. Agents do not browse pages—they think inside continuous reasoning loops, bombarding databases with bursts of concurrent point lookups, deep analytical aggregations, and hybrid semantic searches.

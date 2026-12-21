@@ -8,7 +8,7 @@ communities:
 years: ["2027"]
 track: "AI Agents & Developer Productivity"
 session_type: "Talk"
-duration: "45 mins"
+duration: "40 mins"
 ---
 
 AI agents are relatively straightforward to prototype, but notoriously difficult to make resilient in enterprise production. When an autonomous agent crashes halfway through executing a multi-step workflow spanning several API calls and database mutations, what guarantees state consistency? How do you resume without duplicating side effects or losing customer context?

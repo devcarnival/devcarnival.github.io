@@ -8,7 +8,7 @@ speakers:
 years: ["2027"]
 track: "AI & Future of Software"
 session_type: "Talk"
-duration: "45 mins"
+duration: "40 mins"
 ---
 
 Technology has always played an important role in human life. It has transformed the way we live, work, communicate, learn and solve problems. From simple tools used by our ancestors to artificial intelligence used today, technology continues to shape our world and will define our future. In this session let's discover together on the evolution of technology from the past to future forward.

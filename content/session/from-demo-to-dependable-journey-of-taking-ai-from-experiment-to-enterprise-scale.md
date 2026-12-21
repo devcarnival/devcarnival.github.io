@@ -8,7 +8,7 @@ communities:
 years: ["2027"]
 track: "AI Agents & Developer Productivity"
 session_type: "Talk"
-duration: "45 mins"
+duration: "40 mins"
 ---
 
 Most AI prototypes impress in a staged demo. Far fewer survive the transition into dependable, production-grade enterprise software that customers and businesses can rely upon day in and day out.

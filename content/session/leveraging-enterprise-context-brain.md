@@ -8,7 +8,7 @@ communities:
 years: ["2027"]
 track: "AI Agents & Developer Productivity"
 session_type: "Talk"
-duration: "45 mins"
+duration: "40 mins"
 ---
 
 Every AI agent deployed in an enterprise starts with a cold context window—beginning from zero. In practice, each agent session burns valuable developer time and token budgets just attempting to deduce internal conventions, infrastructure topologies, repository guidelines, and business constraints used across teams.

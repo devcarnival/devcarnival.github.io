@@ -7,7 +7,7 @@ speakers:
 years: ["2027"]
 track: "AI Agents & Developer Productivity"
 session_type: "Workshop"
-duration: "90 mins"
+duration: "85 mins"
 ---
 
 Coding agents are already becoming part of everyday development. But a generic agent does not know your enterprise domain, engineering practices, systems, boundaries, or how your organisation determines that work is correct.

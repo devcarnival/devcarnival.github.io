@@ -8,7 +8,7 @@ communities:
 years: ["2027"]
 track: "AI Security, Infrastructure & DevOps"
 session_type: "Talk"
-duration: "45 mins"
+duration: "40 mins"
 ---
 
 We all hear “move it to the cloud” as if the cloud is a single place where an application somehow runs. It isn’t.

@@ -6,7 +6,7 @@ speakers:
 years: ["2027"]
 track: "AI Security, Infrastructure & DevOps"
 session_type: "Talk"
-duration: "45 mins"
+duration: "40 mins"
 ---
 
 A shared LLM platform breaks in a familiar way. Each team calls a model with its own key, easy questions land on the largest model, and the invoice arrives with no name on it. Retries and agent loops turn one app into the noisy neighbor of every other app on the same inference pool.

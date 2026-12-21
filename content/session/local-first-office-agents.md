@@ -8,7 +8,7 @@ communities:
 years: ["2027"]
 track: "AI Agents & Developer Productivity"
 session_type: "Talk"
-duration: "30-45 mins"
+duration: "40 mins"
 ---
 
 Most of what an office AI assistant does is small: check the schedule, tidy a folder, summarise meeting notes, fill a form. Send every one of those steps to a cloud LLM and you pay per call, wait on a round trip each time, and watch your company's data leave the laptop. 

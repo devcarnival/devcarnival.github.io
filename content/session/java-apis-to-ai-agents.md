@@ -9,7 +9,7 @@ communities:
 years: ["2027"]
 track: "AI Agents & Developer Productivity"
 session_type: "Talk"
-duration: "45 mins"
+duration: "40 mins"
 ---
 
 Enterprise Java applications have traditionally been designed for humans and other software systems to consume through REST APIs, messaging queues, and microservices. With the rise of agentic AI, autonomous AI agents are emerging as a completely new category of consumer. But simply exposing an endpoint to an LLM does not make an enterprise application agent-ready.

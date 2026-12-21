@@ -8,7 +8,7 @@ communities:
 years: ["2027"]
 track: "AI Security, Infrastructure & DevOps"
 session_type: "Workshop"
-duration: "90 mins"
+duration: "85 mins"
 ---
 
 Modern cloud architectures constantly face NP-hard combinatorial optimization challenges: multi-region resource allocation, container bin-packing, serverless cold-start routing, and dynamic load balancing under volatile traffic conditions.
