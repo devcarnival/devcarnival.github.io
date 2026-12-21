@@ -3,6 +3,8 @@ baseURL = "https://devcarnival.github.io/"
 languageCode = "en-us"
 enableRobotsTXT = true
 buildFuture = true
+# Temporarily exclude /projects/ from the hosted site; remove this line to re-enable
+ignoreFiles = ["content/projects/"]
 
 [sitemap]
   changefreq = "weekly"
