@@ -1,5 +1,6 @@
 ---
 title: "Tech Pavilion at DevCarnival 2027"
+url: "/tech-pavilion/"
 description: "Showcase your developer tools, open-source projects, and innovations at the DevCarnival Tech Pavilion in Chennai. Connect with mentors and industry leaders."
 keywords:
   - "DevCarnival Tech Pavilion"
@@ -24,8 +25,8 @@ Participate as a team of at most **2 members** and collaborate to bring your ide
 **💡 Professional Mentorship**  
 Get guidance and mentorship from industry professionals to help refine your ideas and strengthen your projects.
 
-**🎪 Showcase Your Project for 2 Days**  
-Get your own stall at DevCarnival to demonstrate your project, interact with attendees, share your work, and receive feedback throughout the **two-day event**.
+**🎪 Showcase Your Project for 1 Day (Day 2)**  
+Get your own stall at DevCarnival to demonstrate your project, interact with attendees, share your work, and receive feedback on **Day 2** of the event.
 
 ### Focus Technical Skills & Domains
 

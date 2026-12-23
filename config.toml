@@ -3,8 +3,6 @@ baseURL = "https://devcarnival.github.io/"
 languageCode = "en-us"
 enableRobotsTXT = true
 buildFuture = true
-# Temporarily exclude /projects/ from the hosted site; remove this line to re-enable
-ignoreFiles = ["content/projects/"]
 
 [sitemap]
   changefreq = "weekly"
@@ -46,13 +44,17 @@ ignoreFiles = ["content/projects/"]
     url = "/schedule"
     weight = 2
   [[menu.main]]
+    name = "Tech Pavilion"
+    url = "/tech-pavilion"
+    weight = 3
+  [[menu.main]]
     name = "Community"
     url = "/communities"
-    weight = 3
+    weight = 4
   [[menu.main]]
     name = "Venue"
     url = "/#venue"
-    weight = 4
+    weight = 5
 
 [taxonomies]
   tag = "tags"
@@ -63,6 +65,7 @@ ignoreFiles = ["content/projects/"]
 [permalinks]
   session = "/session/:slug/"
   communities = "/communities/:slug/"
+  projects = "/tech-pavilion/:slug/"
 
 [markup]
   [markup.goldmark]
