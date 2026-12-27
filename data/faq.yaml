@@ -1,0 +1,70 @@
+categories:
+  - id: "event"
+    label: "Event & Venue"
+  - id: "tickets"
+    label: "Tickets & Swag"
+  - id: "workshops"
+    label: "Tracks & Dev Room"
+  - id: "pavilion"
+    label: "Tech Pavilion"
+
+items:
+  - id: "what-is-devcarnival"
+    category: "event"
+    featured: true
+    question: "What is DevCarnival and when is it happening?"
+    answer: "DevCarnival is a two-day developer-focused technology festival taking place on Friday, January 8 and Saturday, January 9, 2027 in Chennai. It brings together developers, tech communities, students, researchers, and industry professionals for parallel tech tracks, talks, and hands-on workshops."
+
+  - id: "venue-location"
+    category: "event"
+    featured: true
+    question: "Where is the venue located?"
+    answer: "DevCarnival 2027 will be hosted at Ramakrishna Mission Vivekananda College (Autonomous), Chennai. You can find the venue details and map pin in the [Venue section](/#venue) on the home page."
+
+  - id: "ticket-tiers"
+    category: "tickets"
+    featured: true
+    question: "What pass options are available and how do I register?"
+    answer: "Official passes are hosted on [KonfHub](https://konfhub.com/dev-carnival) with three tiers: AI Day Ticket (Day 1 Only) at ₹850, Day 2 Talks Ticket (Day 2 Only) at ₹850, and the Full Access Pass (Both Days, including hands-on Dev Room workshops) at ₹1,000. You can register directly from the [Dev Passport section](/#passport) on the home page. For separate Day 1 or Day 2 passes, please reach out to us at [contact@devcarnival.com](mailto:contact@devcarnival.com)."
+
+  - id: "swag-and-tshirt"
+    category: "tickets"
+    featured: true
+    question: "Do pass holders receive a T-shirt and welcome kit?"
+    answer: "Yes! All pass holders receive the official DevCarnival welcome kit, conference badge, and conference T-shirt (powered by Azul). You can select your preferred T-shirt size (XS through 3XL) during registration on [KonfHub](https://konfhub.com/dev-carnival)."
+
+  - id: "dev-room-workshops"
+    category: "workshops"
+    featured: true
+    question: "What is the Dev Room and do I need to bring a laptop?"
+    answer: "The Dev Room is a collaborative environment where you work alongside fellow speakers and developers through interactive, hands-on coding workshops and live engineering labs with modern AI, cloud-native, and real-world developer tools. Bringing your own laptop with a charger is recommended so you can build and collaborate during the sessions."
+
+  - id: "who-can-attend"
+    category: "event"
+    featured: false
+    question: "Who is DevCarnival designed for?"
+    answer: "DevCarnival is built for 5 audience spheres: software developers, tech community members, students, researchers/academia, and industry professionals—whether you are starting out or leading engineering teams."
+
+  - id: "ticket-confirmation"
+    category: "tickets"
+    featured: false
+    question: "How will I receive my ticket after registering?"
+    answer: "Once your registration is complete on [KonfHub](https://konfhub.com/dev-carnival), your official QR e-ticket and booking receipt are sent automatically to your registered email and WhatsApp."
+
+  - id: "parallel-tracks"
+    category: "workshops"
+    featured: false
+    question: "What topics are covered across the parallel tracks?"
+    answer: "DevCarnival features 45+ talks across 4+ parallel tracks covering AI, Cloud-Native technologies, Backend and Full-Stack engineering, DevOps, Software Testing & UI Quality, Data, System Design, Java, and emerging technologies. Check the [Schedule page](/schedule/) for the full lineup."
+
+  - id: "tech-pavilion-what"
+    category: "pavilion"
+    featured: false
+    question: "What is the Tech Pavilion?"
+    answer: "The [Tech Pavilion](/tech-pavilion/) is a showcase space on Day 2 where student innovators and developer teams (up to 2 members per team) get their own stall to demonstrate projects, interact with attendees, and receive mentorship from industry professionals."
+
+  - id: "contact-organizers"
+    category: "event"
+    featured: false
+    question: "How can I reach the organizers for sponsorship or other queries?"
+    answer: "For sponsorship inquiries, community partnerships, or any questions not covered here, please reach out to us at [contact@devcarnival.com](mailto:contact@devcarnival.com)."

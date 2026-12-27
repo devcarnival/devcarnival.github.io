@@ -372,4 +372,26 @@ repo's people-join contract (§4.1) for booth hosts.
         </div>
     </div>
 </section>
+
+{{/* ====================== FEATURED FAQ ====================== */}}
+{{ $featuredFaqs := where $.Site.Data.faq.items "featured" true }}
+{{ if gt (len $featuredFaqs) 0 }}
+<section class="dc-section" id="faq">
+    <div class="container">
+        <div class="row g-5 align-items-start">
+            <div class="col-lg-4">
+                <span class="dc-kicker">// quick answers</span>
+                <h2 class="dc-section-title">Got <span class="dc-neon-cyan">Questions?</span></h2>
+                <p class="dc-section-lead mb-4">
+                    Everything you need to know about passes, the venue, Dev Room workshops, and conference swag.
+                </p>
+                <a class="dc-btn dc-btn--ghost" href="{{ "/faq/" | relURL }}">View all FAQs &rarr;</a>
+            </div>
+            <div class="col-lg-8">
+                {{ partial "faq-accordion.html" (dict "items" $featuredFaqs "accordionId" "dcHomeFaqAccordion" "openFirst" true "showCategory" false) }}
+            </div>
+        </div>
+    </div>
+</section>
+{{ end }}
 {{ end }}

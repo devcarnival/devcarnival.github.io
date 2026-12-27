@@ -1,0 +1,79 @@
+{{ define "main" }}
+
+<section class="hero-section text-center position-relative">
+  <div class="container">
+    <span class="dc-kicker">// devcarnival 2027 &middot; help desk</span>
+    <h1 class="display-4 fw-bold mb-3">Frequently Asked <span class="text-gradient">Questions</span></h1>
+    <p class="lead text-secondary mx-auto mb-0" style="max-width: 720px; font-size: 1.05rem;">
+      Find quick answers about passes, venue logistics, parallel tracks, hands-on Dev Room workshops, and the Tech Pavilion.
+    </p>
+  </div>
+</section>
+
+<section class="container pb-5">
+  <div class="mx-auto" style="max-width: 880px;">
+
+    {{/* Category Filter Chips */}}
+    <div class="dc-faq-filters mb-4" role="tablist" aria-label="Filter FAQ by category">
+      <button type="button" class="dc-faq-filter is-active" data-faq-filter="all" aria-pressed="true">
+        All ({{ len $.Site.Data.faq.items }})
+      </button>
+      {{- range $.Site.Data.faq.categories -}}
+        {{- $catItems := where $.Site.Data.faq.items "category" .id -}}
+        <button type="button" class="dc-faq-filter" data-faq-filter="{{ .id }}" aria-pressed="false">
+          {{ .label }} ({{ len $catItems }})
+        </button>
+      {{- end -}}
+    </div>
+
+    {{/* Accordion List */}}
+    {{ partial "faq-accordion.html" (dict "items" $.Site.Data.faq.items "accordionId" "dcPageFaqAccordion" "openFirst" true "showCategory" true) }}
+
+    {{/* Still have questions CTA */}}
+    <div class="mt-5 p-4 d-flex flex-column flex-md-row align-items-md-center justify-content-between gap-3"
+         style="background: var(--dc-surface); border: 1px solid var(--dc-line);">
+      <div>
+        <span class="dc-kicker d-block mb-1">// still have questions?</span>
+        <h2 class="h5 fw-bold mb-1" style="color: var(--dc-text);">We're happy to help.</h2>
+        <p class="mb-0 small" style="color: var(--dc-text-dim);">
+          Reach out to the DevCarnival team or head straight to registration.
+        </p>
+      </div>
+      <div class="d-flex flex-wrap gap-2">
+        {{ with $.Site.Params.email }}
+        <a class="dc-btn dc-btn--ghost" href="mailto:{{ . }}">Email Us</a>
+        {{ end }}
+        <a class="dc-btn" href="{{ "/#passport" | relURL }}">Get Your Pass &rarr;</a>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<script>
+(function () {
+  var buttons = document.querySelectorAll('[data-faq-filter]');
+  var items = document.querySelectorAll('#dcPageFaqAccordion [data-faq-category]');
+  if (!buttons.length || !items.length) return;
+
+  buttons.forEach(function (btn) {
+    btn.addEventListener('click', function () {
+      var filter = btn.getAttribute('data-faq-filter');
+
+      buttons.forEach(function (b) {
+        var active = b === btn;
+        b.classList.toggle('is-active', active);
+        b.setAttribute('aria-pressed', active ? 'true' : 'false');
+      });
+
+      items.forEach(function (item) {
+        var cat = item.getAttribute('data-faq-category');
+        var show = filter === 'all' || cat === filter;
+        item.hidden = !show;
+      });
+    });
+  });
+}());
+</script>
+
+{{ end }}

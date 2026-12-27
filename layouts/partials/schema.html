@@ -145,6 +145,29 @@
 </script>
 {{ end }}
 
+{{/* FAQPage Schema for /faq/ */}}
+{{ if eq .Section "faq" }}
+{{ $faqEntities := slice }}
+{{ range $.Site.Data.faq.items }}
+  {{ $faqEntities = $faqEntities | append (dict
+    "@type" "Question"
+    "name" .question
+    "acceptedAnswer" (dict
+      "@type" "Answer"
+      "text" (.answer | markdownify | plainify)
+    )
+  ) }}
+{{ end }}
+{{ $faqPage := dict
+  "@context" "https://schema.org"
+  "@type" "FAQPage"
+  "mainEntity" $faqEntities
+}}
+<script type="application/ld+json">
+{{ $faqPage | jsonify | safeJS }}
+</script>
+{{ end }}
+
 {{/* Breadcrumbs Schema for non-home pages */}}
 {{ if not .IsHome }}
 {{ $breadcrumb := dict

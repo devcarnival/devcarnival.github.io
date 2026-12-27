@@ -1,0 +1,37 @@
+{{/* Reusable FAQ accordion partial.
+     Expects a dict:
+       - "items": slice of FAQ items from data/faq.yaml
+       - "accordionId": unique DOM id for the accordion container
+       - "openFirst": bool (whether the first item starts expanded)
+       - "showCategory": bool (whether to include data-category attribute for filtering)
+*/}}
+{{- $accordionId := .accordionId | default "dcFaqAccordion" -}}
+{{- $openFirst := .openFirst | default false -}}
+{{- $showCategory := .showCategory | default false -}}
+
+<div class="dc-faq-list" id="{{ $accordionId }}">
+  {{- range $idx, $item := .items -}}
+    {{- $collapseId := printf "%s-item-%d" $accordionId $idx -}}
+    {{- $isOpen := and $openFirst (eq $idx 0) -}}
+    <div class="dc-faq-item"{{ if $showCategory }} data-faq-category="{{ $item.category }}"{{ end }}>
+      <h3 class="m-0">
+        <button class="dc-faq-trigger"
+                type="button"
+                data-bs-toggle="collapse"
+                data-bs-target="#{{ $collapseId }}"
+                aria-expanded="{{ if $isOpen }}true{{ else }}false{{ end }}"
+                aria-controls="{{ $collapseId }}">
+          <span>{{ $item.question }}</span>
+          <span class="dc-faq-trigger__icon" aria-hidden="true">+</span>
+        </button>
+      </h3>
+      <div id="{{ $collapseId }}"
+           class="collapse{{ if $isOpen }} show{{ end }}"
+           data-bs-parent="#{{ $accordionId }}">
+        <div class="dc-faq-body">
+          {{ $item.answer | markdownify }}
+        </div>
+      </div>
+    </div>
+  {{- end -}}
+</div>
