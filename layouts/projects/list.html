@@ -126,7 +126,10 @@
 
   <!-- Project Grid -->
   <div class="row g-4" id="projectGrid">
-    {{ range shuffle .Pages }}
+    {{ $corporatePages := sort (where .Pages "Params.participant_type" "Corporate") "Title" }}
+    {{ $otherPages := sort (where .Pages "Params.participant_type" "ne" "Corporate") "Params.booth_number" }}
+    {{ $orderedPages := $corporatePages | append $otherPages }}
+    {{ range $orderedPages }}
     {{ $bDomains := apply .Params.business_domains "urlize" "." }}
     {{ $tDomains := apply .Params.tech_domains "urlize" "." }}
 
@@ -145,7 +148,9 @@
     {{ end }}
     {{ $searchData := lower (delimit $searchTerms " ") }}
 
-    <div class="col-12 col-md-6 col-lg-4 project-item" data-business="{{ delimit $bDomains " " }}"
+    <div class="col-12 col-md-6 col-lg-4 project-item"
+      data-participant-type="{{ lower (.Params.participant_type | default "students") }}"
+      data-business="{{ delimit $bDomains " " }}"
       data-tech="{{ delimit $tDomains " " }}" data-search="{{ $searchData }}">
 
       <div class="feature-card d-flex flex-column h-100">
@@ -222,20 +227,23 @@
 
 <!-- Project Shuffling, Search & Filter Logic JS -->
 <script>
-  // Fisher-Yates (Knuth) Shuffle Algorithm
+  // Fisher-Yates (Knuth) Shuffle Algorithm — keep Corporate projects first in order, shuffle the rest
   function shuffleProjects() {
     const grid = document.getElementById('projectGrid');
     if (!grid) return;
     const items = Array.from(grid.querySelectorAll('.project-item'));
     if (items.length <= 1) return;
 
-    for (let i = items.length - 1; i > 0; i--) {
+    const corporateItems = items.filter(item => item.dataset.participantType === 'corporate');
+    const otherItems = items.filter(item => item.dataset.participantType !== 'corporate');
+
+    for (let i = otherItems.length - 1; i > 0; i--) {
       const j = Math.floor(Math.random() * (i + 1));
-      [items[i], items[j]] = [items[j], items[i]];
+      [otherItems[i], otherItems[j]] = [otherItems[j], otherItems[i]];
     }
 
     const noAlert = document.getElementById('noProjectsAlert');
-    items.forEach(item => {
+    corporateItems.concat(otherItems).forEach(item => {
       if (noAlert) {
         grid.insertBefore(item, noAlert);
       } else {
