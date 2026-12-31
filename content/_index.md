@@ -1,6 +1,6 @@
 ---
 title: "DevCarnival | Technology. People. Purpose."
-description: "DevCarnival is a two-day developer-focused technology festival in Chennai (Jan 8–9, 2027) uniting developers, tech communities, students, researchers, and industry for parallel tracks, talks, and hands-on Dev Room workshops."
+description: "DevCarnival is a two-day developer-focused technology festival in Chennai (Jan 8–9, 2027) uniting developers, tech communities, students, researchers, and industry for parallel sessions, talks, and hands-on Dev Room workshops."
 keywords:
   - "DevCarnival"
   - "DevCarnival Chennai"
@@ -21,9 +21,9 @@ hero_beats:
     start: 0.00
     end: 0.20
     hero: true
-  - title: "Parallel Tech Tracks."
+  - title: "Parallel Tech Sessions."
     subtitle: "Tech talks & workshops across AI, Cloud-Native, Backend, DevOps, Data, System Design & Java."
-    tag: "tracks/talks-workshops"
+    tag: "sessions/talks-workshops"
     side: "left"
     accent: "purple"
     start: 0.21
@@ -57,8 +57,8 @@ event:
   date: "Fri, Jan 8, 2027 & Sat, Jan 9, 2027"
   location: "Ramakrishna Mission Vivekananda College (Autonomous), Chennai"
 pillars:
-  - title: "Parallel Tech Tracks"
-    description: "Deep-dive tech talks and workshops spread across multiple parallel tracks covering AI, cloud-native technologies, backend and full-stack engineering, DevOps, software testing & UI quality, Java, and emerging technologies."
+  - title: "Parallel Tech Sessions"
+    description: "Deep-dive tech talks and workshops spread across multiple parallel halls covering AI, cloud-native technologies, backend and full-stack engineering, DevOps, software testing & UI quality, Java, and emerging technologies."
   - title: "Hands-on Workshop · Dev Room"
     description: "Participate in practical, guided workshops in our dedicated Dev Room—building with modern AI, cloud-native tools, and real-world engineering workflows alongside practitioners."
   - title: "Shared Learning Ecosystem"
@@ -68,7 +68,7 @@ stats:
   - num: "2"
     label: "Days"
   - num: "4+"
-    label: "Parallel Tracks"
+    label: "Parallel Halls"
   - num: "45+"
     label: "Talks"
   - num: "Dev Room"

@@ -1,9 +1,8 @@
 {{/* Schedule Timeline Item Partial */}}
-{{/* Expects context dict: (dict "slot" $slot "time" $time "showHall" $showHall "hallTrack" $hallTrack) */}}
+{{/* Expects context dict: (dict "slot" $slot "time" $time "showHall" $showHall) */}}
 {{ $slot := .slot }}
 {{ $time := .time }}
 {{ $showHall := .showHall }}
-{{ $hallTrack := .hallTrack | default "" }}
 
 {{ if $slot }}
   {{ if $slot.session }}
@@ -14,7 +13,6 @@
 
     {{ $sTitle := "" }}
     {{ $sSummary := "" }}
-    {{ $sTrack := or $slot.meta "" }}
     {{ $sType := "talk" }}
     {{ $sSpeakers := slice }}
     {{ $sCompanies := slice }}
@@ -22,7 +20,6 @@
     {{ with $sPage }}
       {{ $sTitle = .Title }}
       {{ $sSummary = plainify (or .Description .Summary "") }}
-      {{ with .Params.track }}{{ $sTrack = . }}{{ end }}
       {{ with .Params.session_type }}{{ $sType = . }}{{ end }}
       {{ range .Params.speakers }}
         {{ $spSlug := . }}
@@ -48,42 +45,17 @@
       {{ with $slot.speaker }}{{ $sSpeakers = $sSpeakers | append . }}{{ end }}
     {{ end }}
 
-    {{ $combinedTrack := $sTrack }}
-    {{ $trackKey := "general" }}
-    {{ if $hallTrack }}
-      {{ $combinedTrack = printf "%s %s" $combinedTrack $hallTrack }}
-      {{ $lowerHt := lower $hallTrack }}
-      {{ if or (strings.Contains $lowerHt "pedagogy") (strings.Contains $lowerHt "aipedagogy") }}
-        {{ $trackKey = "aipedagogy" }}
-        {{ $combinedTrack = printf "%s aipedagogy aipetagogy pedagogy petagogy academia academic" $combinedTrack }}
-      {{ else if strings.Contains $lowerHt "aisecops" }}
-        {{ $trackKey = "aisecops" }}
-        {{ $combinedTrack = printf "%s aisecops secops cybersecurity cyber security" $combinedTrack }}
-      {{ else if strings.Contains $lowerHt "aiops" }}
-        {{ $trackKey = "aiops" }}
-        {{ $combinedTrack = printf "%s aiops sre devops infrastructure" $combinedTrack }}
-      {{ else if strings.Contains $lowerHt "enterprise" }}
-        {{ $trackKey = "enterprise-ai" }}
-        {{ $combinedTrack = printf "%s enterprise ai" $combinedTrack }}
-      {{ else if strings.Contains $lowerHt "workshop" }}
-        {{ $trackKey = "ai-workshops" }}
-        {{ $combinedTrack = printf "%s workshop hands-on" $combinedTrack }}
-      {{ end }}
-    {{ end }}
-
     <div class="dc-timeline-node schedule-item"
          data-title="{{ lower $sTitle }}"
          data-speakers="{{ lower (delimit $sSpeakers " ") }}"
          data-company="{{ lower (delimit $sCompanies " ") }}"
-         data-track="{{ lower $combinedTrack }}"
-         data-track-key="{{ $trackKey }}"
          data-hall="{{ lower (or $slot.hall "") }}"
          data-hall-slug="{{ (or $slot.hall "") | urlize }}"
          data-type="{{ lower $sType }}"
          data-summary="{{ lower $sSummary }}">
       <div class="dc-timeline-marker" aria-hidden="true"></div>
       <div class="dc-timeline-card">
-        {{/* Header: Time, Hall badge, Track / Type badges */}}
+        {{/* Header: Time, Hall badge, Type badges */}}
         <div class="dc-timeline-card__header">
           <div class="d-flex align-items-center flex-wrap gap-2">
             <span class="dc-timeline-time dc-mono">
@@ -96,15 +68,7 @@
             {{ end }}
           </div>
           <div class="d-flex align-items-center flex-wrap gap-1">
-            {{ with $hallTrack }}
-              <span class="dc-timeline-badge dc-timeline-badge--track dc-mono">{{ . }}</span>
-            {{ end }}
             {{ with $sPage }}
-              {{ with .Params.track }}
-                {{ if ne . $hallTrack }}
-                  <span class="dc-timeline-badge dc-timeline-badge--topic dc-mono" style="opacity:0.85;">{{ . }}</span>
-                {{ end }}
-              {{ end }}
               {{ with .Params.session_type }}
                 <span class="dc-timeline-badge dc-timeline-badge--type dc-mono">{{ . }}</span>
               {{ end }}
@@ -159,29 +123,7 @@
 
   {{ else }}
     {{/* Workshop or placeholder cell without dedicated session page */}}
-    {{ $trackKey := "general" }}
-    {{ $combinedPlaceholderTrack := or $slot.meta "" }}
-    {{ if $hallTrack }}
-      {{ $combinedPlaceholderTrack = printf "%s %s" $combinedPlaceholderTrack $hallTrack }}
-      {{ $lowerHt := lower $hallTrack }}
-      {{ if or (strings.Contains $lowerHt "pedagogy") (strings.Contains $lowerHt "aipedagogy") }}
-        {{ $trackKey = "aipedagogy" }}
-        {{ $combinedPlaceholderTrack = printf "%s aipedagogy aipetagogy pedagogy petagogy academia academic" $combinedPlaceholderTrack }}
-      {{ else if strings.Contains $lowerHt "aisecops" }}
-        {{ $trackKey = "aisecops" }}
-        {{ $combinedPlaceholderTrack = printf "%s aisecops secops cybersecurity cyber security" $combinedPlaceholderTrack }}
-      {{ else if strings.Contains $lowerHt "aiops" }}
-        {{ $trackKey = "aiops" }}
-        {{ $combinedPlaceholderTrack = printf "%s aiops sre devops infrastructure" $combinedPlaceholderTrack }}
-      {{ else if strings.Contains $lowerHt "enterprise" }}
-        {{ $trackKey = "enterprise-ai" }}
-        {{ $combinedPlaceholderTrack = printf "%s enterprise ai" $combinedPlaceholderTrack }}
-      {{ else if strings.Contains $lowerHt "workshop" }}
-        {{ $trackKey = "ai-workshops" }}
-        {{ $combinedPlaceholderTrack = printf "%s workshop hands-on" $combinedPlaceholderTrack }}
-      {{ end }}
-    {{ end }}
-    {{ $isWs := or (strings.Contains (lower (or $slot.range "")) "workshop") (strings.Contains (lower (or $slot.meta "")) "workshop") (strings.Contains (lower (or $slot.title "")) "workshop") (eq $trackKey "ai-workshops") }}
+    {{ $isWs := or (strings.Contains (lower (or $slot.range "")) "workshop") (strings.Contains (lower (or $slot.meta "")) "workshop") (strings.Contains (lower (or $slot.title "")) "workshop") (strings.Contains (lower (or $slot.hall "")) "g-23") }}
     {{ $placeholderType := cond $isWs "workshop" "talk" }}
     {{ $pSpeakers := slice }}
     {{ $pCompanies := slice }}
@@ -209,8 +151,6 @@
          data-title="{{ lower (or $slot.title "workshop") }}"
          data-speakers="{{ lower (delimit $pSpeakers " ") }}"
          data-company="{{ lower (delimit $pCompanies " ") }}"
-         data-track="{{ lower $combinedPlaceholderTrack }}"
-         data-track-key="{{ $trackKey }}"
          data-hall="{{ lower (or $slot.hall "") }}"
          data-hall-slug="{{ (or $slot.hall "") | urlize }}"
          data-type="{{ $placeholderType }}"
@@ -229,13 +169,8 @@
             {{ end }}
           </div>
           <div class="d-flex align-items-center flex-wrap gap-1">
-            {{ with $hallTrack }}
-              <span class="dc-timeline-badge dc-timeline-badge--track dc-mono">{{ . }}</span>
-            {{ end }}
             {{ with $slot.meta }}
-              {{ if ne . $hallTrack }}
-                <span class="dc-timeline-badge dc-timeline-badge--type dc-mono">{{ . }}</span>
-              {{ end }}
+              <span class="dc-timeline-badge dc-timeline-badge--type dc-mono">{{ . }}</span>
             {{ end }}
           </div>
         </div>

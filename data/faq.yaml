@@ -4,7 +4,7 @@ categories:
   - id: "tickets"
     label: "Tickets & Swag"
   - id: "workshops"
-    label: "Tracks & Dev Room"
+    label: "Sessions & Dev Room"
   - id: "pavilion"
     label: "Tech Pavilion"
 
@@ -13,7 +13,7 @@ items:
     category: "event"
     featured: true
     question: "What is DevCarnival and when is it happening?"
-    answer: "DevCarnival is a two-day developer-focused technology festival taking place on Friday, January 8 and Saturday, January 9, 2027 in Chennai. It brings together developers, tech communities, students, researchers, and industry professionals for parallel tech tracks, talks, and hands-on workshops."
+    answer: "DevCarnival is a two-day developer-focused technology festival taking place on Friday, January 8 and Saturday, January 9, 2027 in Chennai. It brings together developers, tech communities, students, researchers, and industry professionals for parallel tech sessions, talks, and hands-on workshops."
 
   - id: "venue-location"
     category: "event"
@@ -54,8 +54,8 @@ items:
   - id: "parallel-tracks"
     category: "workshops"
     featured: false
-    question: "What topics are covered across the parallel tracks?"
-    answer: "DevCarnival features 45+ talks across 4+ parallel tracks covering AI, Cloud-Native technologies, Backend and Full-Stack engineering, DevOps, Software Testing & UI Quality, Data, System Design, Java, and emerging technologies. Check the [Schedule page](/schedule/) for the full lineup."
+    question: "What topics are covered across the conference?"
+    answer: "DevCarnival features 45+ talks across 4+ parallel halls covering AI, Cloud-Native technologies, Backend and Full-Stack engineering, DevOps, Software Testing & UI Quality, Data, System Design, Java, and emerging technologies. Check the [Schedule page](/schedule/) for the full lineup."
 
   - id: "tech-pavilion-what"
     category: "pavilion"

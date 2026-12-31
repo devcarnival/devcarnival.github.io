@@ -4,7 +4,6 @@ slug: "algo-thinking-in-ai-world"
 speakers:
   - "arun"
 years: ["2027"]
-track: "AI & Future of Software"
 session_type: "Talk"
 duration: "40 mins"
 ---

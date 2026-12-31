@@ -5,7 +5,6 @@ weight: 1
 speakers:
   - "kamakoti"
 years: ["2027"]
-track: "AI & Future of Software"
 session_type: "Keynote"
 duration: "30 mins"
 ---

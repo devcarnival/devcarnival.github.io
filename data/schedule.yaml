@@ -19,16 +19,12 @@ days:
     - time: 09:30 AM – 10:00 AM
       title: 'India''s Next IT Opportunity: Reimagining Software in the AI Era'
       session: reimagining-software-india
-  section_title: Workshops & Parallel Tracks
+  section_title: Workshops & Tech Talks
   halls:
   - name: Subramania Bharathi Hall
-    sub: (Enterprise AI)
   - name: Sarada Hall
-    sub: (AIOps Track)
   - name: NVS Lecture Hall (G-23)
-    sub: (AI Workshops)
   - name: G-01 Classroom
-    sub: (AIpedagogy Track)
   rows:
   - time: 09:30 AM – 10:15 AM
     cells:
@@ -190,7 +186,7 @@ days:
     cells:
     - hall: G-01 Classroom
       title: Networking
-      meta: AI Pedagogy Track Networking
+      meta: Networking
 - id: day2
   name: Day 2 · Tech Talks
   date: Jan 9, 2027
@@ -205,13 +201,9 @@ days:
   section_title: Parallel Tech Talks
   halls:
   - name: Subramania Bharathi Hall
-    sub: (Enterprise AI)
   - name: Sarada Hall
-    sub: (AIOps Track)
   - name: NVS Lecture Hall (G-23)
-    sub: (AI Workshops)
   - name: G-01 Classroom
-    sub: (AISecOps Track)
   rows:
   - time: 10:00 AM – 10:40 AM
     cells:

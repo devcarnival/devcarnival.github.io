@@ -5,7 +5,6 @@ speakers:
   - "baradwaj-raman"
   - "anten-edilbert"
 years: ["2027"]
-track: "AI & Future of Software"
 session_type: "Talk"
 duration: "40 mins"
 ---

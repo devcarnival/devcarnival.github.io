@@ -4,7 +4,6 @@ slug: "open-source-eda-with-esim"
 speakers:
   - "sumanto-kar"
 years: ["2027"]
-track: "AI & Future of Software"
 session_type: "Talk"
 duration: "40 mins"
 ---

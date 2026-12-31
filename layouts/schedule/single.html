@@ -32,30 +32,20 @@
       <div class="col-lg-5 col-md-6">
         <label for="scheduleSearchInput" class="dc-label">// SEARCH SCHEDULE</label>
         <div class="position-relative">
-          <input type="search" id="scheduleSearchInput" class="dc-input" placeholder="Search by title, speaker, company, track, or topic..." autocomplete="off">
+          <input type="search" id="scheduleSearchInput" class="dc-input" placeholder="Search by title, speaker, company, venue, or topic..." autocomplete="off">
         </div>
       </div>
 
-      <!-- Track / Hall Filter -->
+      <!-- Venue Filter -->
       <div class="col-lg-3 col-md-3">
-        <label for="scheduleTrackFilter" class="dc-label">// TRACK / VENUE</label>
+        <label for="scheduleVenueFilter" class="dc-label">// VENUE</label>
         <div class="dc-select-wrap">
-          <select id="scheduleTrackFilter" class="dc-select" onchange="filterSchedule()">
-            <option value="all">All Tracks &amp; Venues</option>
-            <optgroup label="Tracks">
-              <option value="enterprise-ai">Enterprise AI (🏛️ Subramania Bharathi Hall)</option>
-              <option value="aiops">AIOps Track (🏛️ Sarada Hall)</option>
-              <option value="ai-workshops">AI Workshops (🏛️ NVS Lecture Hall (G-23))</option>
-              <option value="aipedagogy">AIpedagogy Track · Day 1 (🏛️ G-01 Classroom)</option>
-              <option value="aisecops">AISecOps Track · Day 2 (🏛️ G-01 Classroom)</option>
-              <option value="keynotes">Morning Keynotes (🏛️ Subramania Bharathi Hall)</option>
-            </optgroup>
-            <optgroup label="Halls / Venues">
-              <option value="hall:Subramania Bharathi Hall">🏛️ Subramania Bharathi Hall</option>
-              <option value="hall:Sarada Hall">🏛️ Sarada Hall</option>
-              <option value="hall:NVS Lecture Hall (G-23)">🏛️ NVS Lecture Hall (G-23)</option>
-              <option value="hall:G-01 Classroom">🏛️ G-01 Classroom</option>
-            </optgroup>
+          <select id="scheduleVenueFilter" class="dc-select" onchange="filterSchedule()">
+            <option value="all">All Venues</option>
+            <option value="hall:Subramania Bharathi Hall">🏛️ Subramania Bharathi Hall</option>
+            <option value="hall:Sarada Hall">🏛️ Sarada Hall</option>
+            <option value="hall:NVS Lecture Hall (G-23)">🏛️ NVS Lecture Hall (G-23)</option>
+            <option value="hall:G-01 Classroom">🏛️ G-01 Classroom</option>
           </select>
         </div>
       </div>
@@ -98,18 +88,13 @@
   <!-- Tab Contents -->
   <div class="tab-content" id="scheduleTabContent">
     {{ range $index, $day := $sched.days }}
-    {{ $hallTracks := dict }}
-    {{ range $day.halls }}
-      {{ $cleanTrack := .sub | default "" | strings.TrimPrefix "(" | strings.TrimSuffix ")" }}
-      {{ $hallTracks = merge $hallTracks (dict .name $cleanTrack) }}
-    {{ end }}
     <div class="tab-pane fade {{ if eq $index 0 }}show active{{ end }}" id="{{ $day.id }}" role="tabpanel">
 
       <!-- Empty state when no search results match -->
       <div class="schedule-no-results d-none text-center p-5 my-4" style="background:var(--dc-surface-2);border:1px dashed var(--dc-line);">
         <div class="mb-2" style="font-size:2rem;">🔍</div>
         <h4 class="h6 fw-bold mb-2" style="color:var(--dc-text);">No matching sessions found</h4>
-        <p class="small text-muted mb-3">Try adjusting your keywords or clearing the track and format filters.</p>
+        <p class="small text-muted mb-3">Try adjusting your keywords or clearing the venue and format filters.</p>
         <button type="button" class="btn btn-sm btn-outline-minimal dc-mono" onclick="resetScheduleFilter()">Reset Filters</button>
       </div>
 
@@ -165,8 +150,6 @@
                  data-title="{{ lower $kTitle }}"
                  data-speakers="{{ lower (delimit $kSpeakers " ") }}"
                  data-company="{{ lower (delimit $kCompanies " ") }}"
-                 data-track="keynote {{ lower $keynoteVenue }} morning keynotes"
-                 data-track-key="keynotes"
                  data-hall="{{ lower $keynoteVenue }}"
                  data-hall-slug="{{ $keynoteVenue | urlize }}"
                  data-type="keynote"
@@ -258,7 +241,7 @@
               {{ $day.section_title }}
             </h2>
             <span class="dc-mono" style="font-size:0.75rem;color:var(--dc-text-mute);">
-              Select a venue to explore its schedule timeline, or view all parallel tracks.
+              Select a venue to explore its schedule timeline, or view all venues.
             </span>
           </div>
         </div>
@@ -357,8 +340,7 @@
                     {{ $rowTime := .time }}
                     {{ range .cells }}
                       {{ if eq .hall $hallName }}
-                        {{ $hTrack := index $hallTracks $hallName }}
-                        {{ partial "schedule-timeline-item.html" (dict "slot" . "time" $rowTime "showHall" false "hallTrack" $hTrack) }}
+                        {{ partial "schedule-timeline-item.html" (dict "slot" . "time" $rowTime "showHall" false) }}
                       {{ end }}
                     {{ end }}
                   {{ end }}
@@ -373,7 +355,7 @@
               <div class="d-flex align-items-center justify-content-between flex-wrap gap-2">
                 <div>
                   <span class="dc-mono" style="color:var(--dc-cyan);font-size:0.75rem;font-weight:600;">FULL SCHEDULE OVERVIEW</span>
-                  <h3 class="h5 mb-0 fw-bold" style="color:var(--dc-text);">🌐 All Parallel Halls &amp; Tracks</h3>
+                  <h3 class="h5 mb-0 fw-bold" style="color:var(--dc-text);">🌐 All Parallel Halls</h3>
                 </div>
                 {{ with index $day.halls 0 }}
                   <button type="button" class="btn btn-sm dc-mono" style="background:var(--dc-surface);color:var(--dc-cyan);border:1px solid var(--dc-line);" onclick="switchVenueTimeline('{{ $day.id }}', '{{ replace (.name | urlize) "#" "" }}')">
@@ -398,8 +380,7 @@
                 {{ else }}
                   {{ $rowTime := .time }}
                   {{ range .cells }}
-                    {{ $hTrack := index $hallTracks .hall }}
-                    {{ partial "schedule-timeline-item.html" (dict "slot" . "time" $rowTime "showHall" true "hallTrack" $hTrack) }}
+                    {{ partial "schedule-timeline-item.html" (dict "slot" . "time" $rowTime "showHall" true) }}
                   {{ end }}
                 {{ end }}
               {{ end }}
@@ -509,35 +490,22 @@
 
   function filterSchedule(fromDaySwitch) {
     var searchInput = document.getElementById('scheduleSearchInput');
-    var trackFilter = document.getElementById('scheduleTrackFilter');
+    var venueFilter = document.getElementById('scheduleVenueFilter');
     var typeFilter = document.getElementById('scheduleTypeFilter');
 
     var rawQuery = searchInput ? searchInput.value.trim() : '';
     var normQuery = normalizeSearchText(rawQuery);
-    var track = trackFilter ? trackFilter.value.toLowerCase() : 'all';
-    var normTrack = normalizeSearchText(track);
+    var venue = venueFilter ? venueFilter.value.toLowerCase() : 'all';
     var type = typeFilter ? typeFilter.value.toLowerCase() : 'all';
 
-    var isFiltering = (rawQuery !== '' || track !== 'all' || type !== 'all');
+    var isFiltering = (rawQuery !== '' || venue !== 'all' || type !== 'all');
     var activePane = getActiveDayPane();
     if (!activePane) return;
     var dayId = activePane.id;
 
-    // Day auto-switch for day-specific track filters:
-    // aipedagogy is Day 1 only!
-    if (!fromDaySwitch) {
-      if ((normTrack.indexOf('pedagogy') !== -1 || normQuery.indexOf('pedagogy') !== -1) && dayId === 'day2') {
-        switchToDay('day1');
-        return;
-      } else if ((normTrack.indexOf('aisecops') !== -1 || normQuery.indexOf('aisecops') !== -1) && dayId === 'day1') {
-        switchToDay('day2');
-        return;
-      }
-    }
-
     // View auto-switch:
-    if (track.startsWith('hall:')) {
-      var hallTarget = track.replace('hall:', '').trim();
+    if (venue.startsWith('hall:')) {
+      var hallTarget = venue.replace('hall:', '').trim();
       var hallSlug = hallTarget.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-+|-+$/g, '');
       switchVenueTimeline(dayId, hallSlug);
     } else if (isFiltering) {
@@ -553,14 +521,11 @@
       var title = item.getAttribute('data-title') || '';
       var speakers = item.getAttribute('data-speakers') || '';
       var company = item.getAttribute('data-company') || '';
-      var itemTrack = item.getAttribute('data-track') || '';
       var hall = item.getAttribute('data-hall') || '';
       var itemType = (item.getAttribute('data-type') || '').toLowerCase();
       var summary = item.getAttribute('data-summary') || '';
 
-      var fullItemText = normalizeSearchText(title + ' ' + speakers + ' ' + company + ' ' + itemTrack + ' ' + hall + ' ' + summary);
-      var normItemTrack = normalizeSearchText(itemTrack);
-      var normHall = normalizeSearchText(hall);
+      var fullItemText = normalizeSearchText(title + ' ' + speakers + ' ' + company + ' ' + hall + ' ' + summary);
 
       // 1. Text Query Match
       var matchesQuery = true;
@@ -568,17 +533,11 @@
         matchesQuery = (fullItemText.indexOf(normQuery) !== -1);
       }
 
-      // 2. Track / Venue Match
-      var matchesTrack = true;
-      if (track !== 'all') {
-        if (track.startsWith('hall:')) {
-          var targetHall = track.replace('hall:', '').trim().toLowerCase();
-          matchesTrack = (hall.toLowerCase().indexOf(targetHall) !== -1);
-        } else {
-          matchesTrack = (normItemTrack.indexOf(normTrack) !== -1) ||
-                         (normHall.indexOf(normTrack) !== -1) ||
-                         (fullItemText.indexOf(normTrack) !== -1);
-        }
+      // 2. Venue Match
+      var matchesVenue = true;
+      if (venue !== 'all' && venue.startsWith('hall:')) {
+        var targetHall = venue.replace('hall:', '').trim().toLowerCase();
+        matchesVenue = (hall.toLowerCase().indexOf(targetHall) !== -1);
       }
 
       // 3. Type / Format Match
@@ -587,7 +546,7 @@
         matchesType = (itemType === type) || (itemType.indexOf(type) !== -1);
       }
 
-      return matchesQuery && matchesTrack && matchesType;
+      return matchesQuery && matchesVenue && matchesType;
     }
 
     // Filter all items in active day
@@ -676,7 +635,7 @@
           emptyHtml += '<button type="button" class="btn btn-sm btn-outline-minimal dc-mono me-2" onclick="switchToDay(\'' + otherDayId + '\')">Switch to ' + otherLabel + ' &rarr;</button>';
         } else {
           emptyHtml += '<h4 class="h6 fw-bold mb-2" style="color:var(--dc-text);">No matching sessions found</h4>';
-          emptyHtml += '<p class="small text-muted mb-3">Try adjusting your keywords or clearing the track and format filters.</p>';
+          emptyHtml += '<p class="small text-muted mb-3">Try adjusting your keywords or clearing the venue and format filters.</p>';
         }
         emptyHtml += '<button type="button" class="btn btn-sm btn-outline-minimal dc-mono" onclick="resetScheduleFilter()">Reset Filters</button>';
         emptyNotice.innerHTML = emptyHtml;
@@ -689,11 +648,11 @@
 
   function resetScheduleFilter() {
     var searchInput = document.getElementById('scheduleSearchInput');
-    var trackFilter = document.getElementById('scheduleTrackFilter');
+    var venueFilter = document.getElementById('scheduleVenueFilter');
     var typeFilter = document.getElementById('scheduleTypeFilter');
 
     if (searchInput) searchInput.value = '';
-    if (trackFilter) trackFilter.value = 'all';
+    if (venueFilter) venueFilter.value = 'all';
     if (typeFilter) typeFilter.value = 'all';
 
     var activePane = getActiveDayPane();

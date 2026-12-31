@@ -4,7 +4,6 @@ slug: "live-data-poisoning-and-backdoor-attacks"
 speakers:
   - "michealJoshuva"
 years: ["2027"]
-track: "AI Security, Infrastructure & DevOps"
 session_type: "Talk"
 duration: "45 mins"
 communities:

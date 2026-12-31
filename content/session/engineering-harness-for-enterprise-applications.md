@@ -5,7 +5,6 @@ speakers:
   - "muthukumaran"
   - "shaama"
 years: ["2027"]
-track: "AI Agents & Developer Productivity"
 session_type: "Workshop"
 duration: "85 mins"
 ---

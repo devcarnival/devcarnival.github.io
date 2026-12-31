@@ -6,7 +6,6 @@ speakers:
 communities:
   - "tamilnadu-java-user-group"
 years: ["2027"]
-track: "Building AI-Powered Applications"
 session_type: "Workshop"
 duration: "85 mins"
 ---

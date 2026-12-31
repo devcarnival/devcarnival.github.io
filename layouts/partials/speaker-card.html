@@ -87,11 +87,6 @@
             {{ $isKeynoteSession := eq .Params.session_type "Keynote" }}
             <div class="dc-speaker-session-box {{ if $isKeynoteSession }}dc-speaker-session-box--keynote{{ end }}">
                 <div class="d-flex flex-wrap gap-2 align-items-center mb-1">
-                    {{ with .Params.track }}
-                    <span class="badge" style="background: rgba(34, 224, 255, 0.08); color: var(--dc-cyan); border: 1px solid rgba(34, 224, 255, 0.25); font-family: var(--dc-font-mono); font-size: 0.65rem;">
-                        {{ . }}
-                    </span>
-                    {{ end }}
                     {{ with or .Params.session_type .Params.sessionType }}
                     <span class="badge" style="background: rgba(255, 47, 185, 0.12); color: var(--dc-magenta); border: 1px solid rgba(255, 47, 185, 0.35); font-family: var(--dc-font-mono); font-size: 0.65rem; font-weight: 700;">
                         {{ . }}

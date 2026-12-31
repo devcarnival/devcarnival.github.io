@@ -4,7 +4,6 @@ slug: "from-dashboards-to-dialogue"
 speakers:
   - "manjunathan"
 years: ["2027"]
-track: "Building AI-Powered Applications"
 session_type: "Talk"
 duration: "40 mins"
 ---

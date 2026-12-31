@@ -6,7 +6,6 @@ speakers:
 communities:
   - "cybervattam"
 years: ["2027"]
-track: "Security Architecture & Emerging Threats"
 session_type: "Talk"
 duration: "45 mins"
 ---

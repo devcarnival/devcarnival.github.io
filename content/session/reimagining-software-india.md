@@ -5,7 +5,6 @@ weight: 2
 speakers:
   - "rajendran"
 years: ["2027"]
-track: "AI & Future of Software"
 session_type: "Keynote"
 duration: "30 mins"
 ---

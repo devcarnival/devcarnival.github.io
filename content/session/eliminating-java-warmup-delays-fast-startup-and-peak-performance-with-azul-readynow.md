@@ -4,7 +4,6 @@ slug: "eliminating-java-warmup-delays-fast-startup-and-peak-performance-with-azu
 speakers:
   - "tarun-lalwani"
 years: ["2027"]
-track: "Enterprise AI"
 session_type: "Talk"
 duration: "40 mins"
 ---

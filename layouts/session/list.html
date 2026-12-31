@@ -31,32 +31,13 @@
         <div class="mb-4 p-3 p-md-4" style="background: var(--dc-surface); border: 1px solid var(--dc-line);">
             <div class="row g-3 align-items-center">
                 <!-- Search Input -->
-                <div class="col-md-7 col-lg-8">
+                <div class="col-md-10">
                     <label for="sessionSearchInput" class="dc-label">// SEARCH SESSIONS</label>
-                    <input type="search" id="sessionSearchInput" class="dc-input" placeholder="Search by title, speaker, company, track, or topic..." autocomplete="off">
-                </div>
-
-                <!-- Track Filter -->
-                <div class="col-md-3 col-lg-2">
-                    <label for="sessionTrackFilter" class="dc-label">// TRACK</label>
-                    <div class="dc-select-wrap">
-                        <select id="sessionTrackFilter" class="dc-select" onchange="filterSessions()">
-                            <option value="all">All Tracks</option>
-                            {{ $tracks := slice }}
-                            {{ range $sessions }}
-                                {{ with .Params.track }}
-                                    {{ $tracks = $tracks | append . }}
-                                {{ end }}
-                            {{ end }}
-                            {{ range ($tracks | uniq | sort) }}
-                                <option value="{{ lower . }}">{{ . }}</option>
-                            {{ end }}
-                        </select>
-                    </div>
+                    <input type="search" id="sessionSearchInput" class="dc-input" placeholder="Search by title, speaker, company, or topic..." autocomplete="off">
                 </div>
 
                 <!-- Reset Button -->
-                <div class="col-md-2 col-lg-2 d-flex align-items-end pt-md-4">
+                <div class="col-md-2 d-flex align-items-end pt-md-4">
                     <button type="button" class="btn btn-outline-minimal w-100" id="sessionResetBtn" onclick="resetSessionSearch()">Reset</button>
                 </div>
             </div>
@@ -83,7 +64,6 @@
                 {{ end }}
                 <div class="col-md-6 session-card-item"
                      data-title="{{ lower .Title }}"
-                     data-track="{{ lower (or .Params.track "") }}"
                      data-type="{{ lower (or .Params.session_type "") }}"
                      data-summary="{{ lower (plainify (or .Summary "")) }}"
                      data-speakers="{{ lower (delimit $speakerNames " ") }}"
@@ -94,11 +74,6 @@
                             <div class="d-flex align-items-start gap-3 flex-grow-1">
                                 <div>
                                     <div class="d-flex align-items-center gap-2 mb-2 flex-wrap">
-                                        {{ if .Params.track }}
-                                        <span class="dc-mono" style="font-size:.72rem;color:var(--dc-cyan);border:1px solid var(--dc-line);padding:.2rem .5rem">
-                                            {{ .Params.track }}
-                                        </span>
-                                        {{ end }}
                                         {{ if .Params.session_type }}
                                         <span class="dc-mono" style="font-size:.72rem;color:var(--dc-text-dim);border:1px solid var(--dc-line);padding:.2rem .5rem">
                                             {{ .Params.session_type }}
@@ -169,7 +144,7 @@
                 <div class="p-5 border rounded-0 shadow-sm" style="background: var(--dc-surface-2); border-color: var(--dc-line) !important;">
                     <span class="dc-mono d-block mb-2" style="color: var(--dc-magenta);">// NO MATCHES</span>
                     <h3 class="h4 fw-bold mb-2" style="color: var(--dc-text);">No sessions found</h3>
-                    <p class="text-secondary small mb-3">No sessions match your search query or selected track. Try clearing your filters.</p>
+                    <p class="text-secondary small mb-3">No sessions match your search query. Try clearing your filters.</p>
                     <button type="button" class="btn btn-outline-minimal btn-sm" onclick="resetSessionSearch()">Clear Search</button>
                 </div>
             </div>
@@ -178,13 +153,11 @@
         <script>
         function filterSessions() {
             var query = document.getElementById('sessionSearchInput').value.trim().toLowerCase();
-            var track = document.getElementById('sessionTrackFilter').value;
             var items = document.querySelectorAll('.session-card-item');
             var visibleCount = 0;
 
             items.forEach(function(item) {
                 var title = item.getAttribute('data-title') || '';
-                var itemTrack = item.getAttribute('data-track') || '';
                 var type = item.getAttribute('data-type') || '';
                 var summary = item.getAttribute('data-summary') || '';
                 var speakers = item.getAttribute('data-speakers') || '';
@@ -192,15 +165,12 @@
 
                 var matchesQuery = !query ||
                                    title.indexOf(query) !== -1 ||
-                                   itemTrack.indexOf(query) !== -1 ||
                                    type.indexOf(query) !== -1 ||
                                    summary.indexOf(query) !== -1 ||
                                    speakers.indexOf(query) !== -1 ||
                                    companies.indexOf(query) !== -1;
 
-                var matchesTrack = (track === 'all') || (itemTrack === track);
-
-                if (matchesQuery && matchesTrack) {
+                if (matchesQuery) {
                     item.classList.remove('d-none');
                     visibleCount++;
                 } else {
@@ -211,7 +181,7 @@
             var stats = document.getElementById('sessionSearchStats');
             var noMsg = document.getElementById('noSessionsMsg');
             if (stats) {
-                if (query || track !== 'all') {
+                if (query) {
                     stats.textContent = 'Showing ' + visibleCount + ' of ' + items.length + ' sessions';
                 } else {
                     stats.textContent = 'Showing all ' + items.length + ' sessions';
@@ -228,9 +198,7 @@
 
         function resetSessionSearch() {
             var input = document.getElementById('sessionSearchInput');
-            var track = document.getElementById('sessionTrackFilter');
             if (input) input.value = '';
-            if (track) track.value = 'all';
             filterSessions();
             if (input) input.focus();
         }

@@ -5,7 +5,6 @@ communities:
 speakers:
   - "udayani"
 years: ["2027"]
-track: "AI Agents & Developer Productivity"
 session_type: "Talk"
 duration: "40 mins"
 ---

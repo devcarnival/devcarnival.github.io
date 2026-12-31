@@ -7,7 +7,6 @@ communities:
   - "chennai-react"
   - "gdg-chennai"
 years: ["2027"]
-track: "Building AI-Powered Applications"
 session_type: "Talk"
 duration: "40 mins"
 ---

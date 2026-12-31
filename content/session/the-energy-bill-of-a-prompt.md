@@ -6,7 +6,6 @@ speakers:
 communities:
   - "azure-developer-community-tamilnadu"
 years: ["2027"]
-track: "AI Security, Infrastructure & DevOps"
 session_type: "Talk"
 duration: "40 mins"
 ---

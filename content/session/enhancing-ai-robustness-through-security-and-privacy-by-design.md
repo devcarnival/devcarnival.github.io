@@ -6,7 +6,6 @@ communities:
   - "cybervattam"
 weight: 4
 years: ["2027"]
-track: "AI Security, Infrastructure & DevOps"
 session_type: "Talk"
 duration: "45 mins"
 ---

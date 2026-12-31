@@ -7,7 +7,6 @@ speakers:
 communities:
   - "azure-developer-community-tamilnadu"
 years: ["2027"]
-track: "Applied AI & Systems"
 session_type: "Workshop"
 duration: "85 mins"
 ---

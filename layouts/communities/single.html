@@ -102,11 +102,6 @@
                     {{ range $associatedSessions }}
                     <div class="card border rounded-0 shadow-sm p-4" style="background:var(--dc-surface);border-color:var(--dc-line) !important;">
                         <div class="d-flex align-items-center gap-2 mb-2 flex-wrap">
-                            {{ if .Params.track }}
-                            <span class="dc-mono" style="font-size:.72rem;color:var(--dc-cyan);border:1px solid var(--dc-line);padding:.2rem .5rem">
-                                {{ .Params.track }}
-                            </span>
-                            {{ end }}
                             {{ if .Params.session_type }}
                             <span class="dc-mono" style="font-size:.72rem;color:var(--dc-text-dim);border:1px solid var(--dc-line);padding:.2rem .5rem">
                                 {{ .Params.session_type }}

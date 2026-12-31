@@ -51,9 +51,6 @@
                 {{ range .Params.years }}
                 <span class="badge bg-light text-dark border font-monospace">{{ . }} Edition</span>
                 {{ end }}
-                {{ with .Params.track }}
-                <span class="badge bg-light text-dark border font-monospace">{{ . }}</span>
-                {{ end }}
                 {{ with or .Params.session_type .Params.sessionType }}
                 <span class="badge bg-light text-dark border font-monospace">{{ . }}</span>
                 {{ end }}
