@@ -123,7 +123,7 @@
 
   {{ else }}
     {{/* Workshop or placeholder cell without dedicated session page */}}
-    {{ $isWs := or (strings.Contains (lower (or $slot.range "")) "workshop") (strings.Contains (lower (or $slot.meta "")) "workshop") (strings.Contains (lower (or $slot.title "")) "workshop") (strings.Contains (lower (or $slot.hall "")) "g-23") }}
+    {{ $isWs := or (strings.Contains (lower (or $slot.range "")) "workshop") (strings.Contains (lower (or $slot.meta "")) "workshop") (strings.Contains (lower (or $slot.title "")) "workshop") (strings.Contains (lower (or $slot.hall "")) "nivethaa") }}
     {{ $placeholderType := cond $isWs "workshop" "talk" }}
     {{ $pSpeakers := slice }}
     {{ $pCompanies := slice }}

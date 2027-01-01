@@ -254,6 +254,22 @@ body.dc-page .navbar {
   color: var(--dc-text-mute);
 }
 
+.dc-brand__ny {
+  align-self: center;
+  font-family: var(--dc-font-mono);
+  font-size: .58rem;
+  font-weight: 600;
+  letter-spacing: .1em;
+  text-transform: uppercase;
+  color: var(--dc-cyan);
+  background: rgba(0, 243, 255, .1);
+  border: 1px solid rgba(0, 243, 255, .45);
+  padding: .16rem .48rem;
+  border-radius: 999px;
+  white-space: nowrap;
+  text-shadow: 0 0 8px rgba(0, 243, 255, .45);
+}
+
 .nav-link,
 .dc-nav .nav-link {
   color: var(--dc-text-dim);
