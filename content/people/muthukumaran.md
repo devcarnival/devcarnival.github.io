@@ -1,6 +1,7 @@
 ---
 title: "Muthukumaran Navaneethakrishnan"
-designation: "Author & Enterprise Architect"
+designation: "Senior Staff Software Engineer"
+company: "KLA"
 image: "images/people/muthukumaran.jpeg"
 socials:
   github: "muthuishere"
