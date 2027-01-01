@@ -3,7 +3,7 @@ title: "Java APIs to AI Agents: Making Enterprise Systems Agent-Ready"
 slug: "java-apis-to-ai-agents"
 speakers:
   - "sai-mounik"
-  - "ashwin-s"
+  - "rohan-j"
 communities:
   - "tamilnadu-java-user-group"
 years: ["2027"]
