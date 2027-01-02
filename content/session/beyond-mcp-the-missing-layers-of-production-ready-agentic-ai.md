@@ -8,6 +8,11 @@ communities:
 years: ["2027"]
 session_type: "Talk"
 duration: "40 mins"
+talk_preview:
+  title: "Talk Preview & Related Work"
+  embed_url: "https://www.linkedin.com/embed/feed/update/urn:li:ugcPost:7544724065463205888"
+  url: "https://www.linkedin.com/posts/vivek-dhayalan-1084211b_beyondmcp-devcarnival-agenticai-ugcPost-7544724065463205888-NIVy/"
+  label: "View on LinkedIn"
 ---
 
 Model Context Protocol (MCP) and modern LLM frameworks make it straightforward to run an agent prototype on a developer's laptop. Keeping that agent operational, secure, and financially viable in enterprise production—facing concurrent users, non-deterministic inputs, and real-world side effects—is a fundamentally harder engineering problem.
