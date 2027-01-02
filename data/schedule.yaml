@@ -22,13 +22,11 @@ days:
   section_title: Workshops & Tech Talks
   halls:
   - name: Subramania Bharathi Hall
-    sub: Capacity 120
   - name: Sarada Hall
-    sub: Capacity 200
   - name: Nivethaa Hall
-    sub: Capacity 100 · Workshop
+    sub: Workshop
   - name: Ramakrishna Hall
-    sub: Capacity 70 · Academia
+    sub: Academia
   rows:
   - time: 09:30 AM – 10:15 AM
     cells:
@@ -205,13 +203,11 @@ days:
   section_title: Parallel Tech Talks
   halls:
   - name: Subramania Bharathi Hall
-    sub: Capacity 120
   - name: Sarada Hall
-    sub: Capacity 200
   - name: Nivethaa Hall
-    sub: Capacity 100 · Workshop
+    sub: Workshop
   - name: Ramakrishna Hall
-    sub: Capacity 70 · AISecOps
+    sub: AISecOps
   rows:
   - time: 10:00 AM – 10:40 AM
     cells:
