@@ -102,7 +102,7 @@ days:
   - time: 12:25 PM – 01:05 PM
     cells:
     - hall: Subramania Bharathi Hall
-      session: when-agents-become-the-users
+      title: TBA
     - hall: Sarada Hall
       session: beyond-mcp-the-missing-layers-of-production-ready-agentic-ai
   - is_break: true
@@ -216,7 +216,7 @@ days:
   - time: 10:00 AM – 10:40 AM
     cells:
     - hall: Subramania Bharathi Hall
-      session: agentic-patterns-with-spring-ai
+      session: when-agents-become-the-users
     - hall: Sarada Hall
       session: kubernetes-meets-ai-agents
     - hall: Nivethaa Hall
@@ -235,7 +235,7 @@ days:
   - time: 10:45 AM – 11:25 AM
     cells:
     - hall: Subramania Bharathi Hall
-      session: leveraging-enterprise-context-brain
+      session: agentic-patterns-with-spring-ai
     - hall: Sarada Hall
       session: llm-powered-ui-a-type-safe-approach-to-ai-generated-interfaces
   - is_break: true
